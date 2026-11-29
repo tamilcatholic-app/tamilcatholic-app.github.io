@@ -1,0 +1,862 @@
+{
+ "MaryMotherOfGod": {
+  "name": "Mary, Mother of God",
+  "wiki": "Mary, mother of Jesus",
+  "wikiTa": "மரியாள் (இயேசுவின் தாய்)"
+ },
+ "StsBasilGreg": {
+  "name": "Saints Basil the Great and Gregory Nazianzen, Bishops and Doctors of the Church",
+  "wiki": "Basil of Caesarea",
+  "wikiTa": "செசாரியா நகர பசீல்"
+ },
+ "NameJesus": {
+  "name": "The Most Holy Name of Jesus",
+  "wiki": "Holy Name of Jesus",
+  "wikiTa": null
+ },
+ "StRayPenyafort": {
+  "name": "Saint Raymond of Penyafort, Priest",
+  "wiki": "Raymond of Peñafort",
+  "wikiTa": null
+ },
+ "StHilaryPoitiers": {
+  "name": "Saint Hilary, Bishop and Doctor of the Church",
+  "wiki": "Hilary of Poitiers",
+  "wikiTa": null
+ },
+ "StAnthonyEgypt": {
+  "name": "Saint Anthony, Abbot",
+  "wiki": "Anthony the Great",
+  "wikiTa": "புனித வனத்து அந்தோனியார்"
+ },
+ "StFabianPope": {
+  "name": "Saint Fabian, Pope and Martyr",
+  "wiki": "Pope Fabian",
+  "wikiTa": "ஃபேபியன் (திருத்தந்தை)"
+ },
+ "StSebastian": {
+  "name": "Saint Sebastian, Martyr",
+  "wiki": "Saint Sebastian",
+  "wikiTa": "செபஸ்தியார்"
+ },
+ "StAgnes": {
+  "name": "Saint Agnes, Virgin and Martyr",
+  "wiki": "Agnes of Rome",
+  "wikiTa": "ரோமின் ஆக்னெஸ்"
+ },
+ "StVincentDeacon": {
+  "name": "Saint Vincent, Deacon and Martyr",
+  "wiki": "Vincent of Saragossa",
+  "wikiTa": null
+ },
+ "StFrancisDeSales": {
+  "name": "Saint Francis de Sales, Bishop and Doctor of the Church",
+  "wiki": "Francis de Sales",
+  "wikiTa": "பிரான்சிசு டி சேலசு"
+ },
+ "StsTimothyTitus": {
+  "name": "Saints Timothy and Titus, Bishops",
+  "wiki": "Saint Timothy",
+  "wikiTa": "புனித திமொத்தேயு"
+ },
+ "StAngelaMerici": {
+  "name": "Saint Angela Merici, Virgin",
+  "wiki": "Angela Merici",
+  "wikiTa": null
+ },
+ "StThomasAquinas": {
+  "name": "Saint Thomas Aquinas, Priest and Doctor of the Church",
+  "wiki": "Thomas Aquinas",
+  "wikiTa": "தாமஸ் அக்குவைனஸ்"
+ },
+ "StJohnBosco": {
+  "name": "Saint John Bosco, Priest",
+  "wiki": "John Bosco",
+  "wikiTa": "ஜான் போஸ்கோ"
+ },
+ "Presentation": {
+  "name": "Presentation of the Lord",
+  "wiki": "Presentation of Jesus",
+  "wikiTa": "இயேசுவைக் கோவிலில் அர்ப்பணித்தல்"
+ },
+ "StBlase": {
+  "name": "Saint Blase, Bishop and Martyr",
+  "wiki": "Saint Blaise",
+  "wikiTa": null
+ },
+ "StAnsgar": {
+  "name": "Saint Ansgar, Bishop",
+  "wiki": "Ansgar",
+  "wikiTa": null
+ },
+ "StAgatha": {
+  "name": "Saint Agatha, Virgin and Martyr",
+  "wiki": "Agatha of Sicily",
+  "wikiTa": "ஆகத்தா"
+ },
+ "StsPaulMiki": {
+  "name": "Saint Paul Miki and Companions, Martyrs",
+  "wiki": "Paul Miki",
+  "wikiTa": null
+ },
+ "StScholastica": {
+  "name": "Saint Scholastica, Virgin",
+  "wiki": "Scholastica",
+  "wikiTa": null
+ },
+ "OurLadyOfLourdes": {
+  "name": "Our Lady of Lourdes",
+  "wiki": "Our Lady of Lourdes",
+  "wikiTa": "லூர்து அன்னை"
+ },
+ "StsCyrilMethodius": {
+  "name": "Saints Cyril, Monk, and Methodius, Bishop",
+  "wiki": "Cyril and Methodius",
+  "wikiTa": null
+ },
+ "SevenHolyFounders": {
+  "name": "The Seven Holy Founders of the Servite Order",
+  "wiki": "Seven Holy Founders of the Servite Order",
+  "wikiTa": null
+ },
+ "StPeterDamian": {
+  "name": "Saint Peter Damian, Bishop and Doctor of the Church",
+  "wiki": "Peter Damian",
+  "wikiTa": "பீட்டர் தமியான்"
+ },
+ "StGregoryNarek": {
+  "name": "Saint Gregory of Narek, Abbot and Doctor of the Church",
+  "wiki": "Gregory of Narek",
+  "wikiTa": "நாரெக் நகரின் கிரகோரி"
+ },
+ "StJoseph": {
+  "name": "Saint Joseph Husband of the Blessed Virgin Mary",
+  "wiki": "Saint Joseph",
+  "wikiTa": "புனித யோசேப்பு"
+ },
+ "Annunciation": {
+  "name": "Annunciation of the Lord",
+  "wiki": "Annunciation",
+  "wikiTa": "இயேசு பிறப்பின் முன்னறிவிப்பு"
+ },
+ "StMartinPope": {
+  "name": "Saint Martin I, Pope and Martyr",
+  "wiki": "Pope Martin I",
+  "wikiTa": "முதலாம் மார்ட்டின் (திருத்தந்தை)"
+ },
+ "StAnselm": {
+  "name": "Saint Anselm, Bishop and Doctor of the Church",
+  "wiki": "Anselm of Canterbury",
+  "wikiTa": "கேன்டர்பரி நகரின் அன்சலேம்"
+ },
+ "StGeorge": {
+  "name": "Saint George, Martyr",
+  "wiki": "Saint George",
+  "wikiTa": "புனித ஜார்ஜ்"
+ },
+ "StAdalbert": {
+  "name": "Saint Adalbert, Bishop and Martyr",
+  "wiki": "Adalbert of Prague",
+  "wikiTa": null
+ },
+ "StFidelisSigmaringen": {
+  "name": "Saint Fidelis of Sigmaringen, Priest and Martyr",
+  "wiki": "Fidelis of Sigmaringen",
+  "wikiTa": "சிக்மரிங்ஞன் பிதேலிஸ்"
+ },
+ "StMarkEvangelist": {
+  "name": "Saint Mark the Evangelist",
+  "wiki": "Mark the Evangelist",
+  "wikiTa": "மாற்கு (நற்செய்தியாளர்)"
+ },
+ "StPeterChanel": {
+  "name": "Saint Peter Chanel, Priest and Martyr",
+  "wiki": "Peter Chanel",
+  "wikiTa": null
+ },
+ "StLouisGrignionMontfort": {
+  "name": "Saint Louis Grignion de Montfort, Priest",
+  "wiki": "Louis de Montfort",
+  "wikiTa": null
+ },
+ "StCatherineSiena": {
+  "name": "Saint Catherine of Siena, Virgin and Doctor of the Church",
+  "wiki": "Catherine of Siena",
+  "wikiTa": "சியன்னா நகர கத்ரீன்"
+ },
+ "StPiusV": {
+  "name": "Saint Pius V, Pope",
+  "wiki": "Pope Pius V",
+  "wikiTa": "ஐந்தாம் பயஸ் (திருத்தந்தை)"
+ },
+ "StJosephWorker": {
+  "name": "Saint Joseph the Worker",
+  "wiki": "Saint Joseph",
+  "wikiTa": "புனித யோசேப்பு"
+ },
+ "StAthanasius": {
+  "name": "Saint Athanasius, Bishop and Doctor of the Church",
+  "wiki": "Athanasius of Alexandria",
+  "wikiTa": "அலெக்சாந்திரியா நகர அத்தனாசியார்"
+ },
+ "StsNereusAchilleus": {
+  "name": "Saints Nereus and Achilleus, Martyrs",
+  "wiki": "Nereus and Achilleus",
+  "wikiTa": null
+ },
+ "StPancras": {
+  "name": "Saint Pancras, Martyr",
+  "wiki": "Pancras of Rome",
+  "wikiTa": null
+ },
+ "OurLadyOfFatima": {
+  "name": "Our Lady of Fatima",
+  "wiki": "Our Lady of Fátima",
+  "wikiTa": "பாத்திமா அன்னை"
+ },
+ "StJohnIPope": {
+  "name": "Saint John I, Pope and Martyr",
+  "wiki": "Pope John I",
+  "wikiTa": "முதலாம் யோவான் (திருத்தந்தை)"
+ },
+ "StBernardineSiena": {
+  "name": "Saint Bernardine of Siena, Priest",
+  "wiki": "Bernardino of Siena",
+  "wikiTa": null
+ },
+ "StChristopherMagallanes": {
+  "name": "Saint Christopher Magallanes, Priest, and Companions, Martyrs",
+  "wiki": "Cristóbal Magallanes",
+  "wikiTa": null
+ },
+ "StRitaCascia": {
+  "name": "Saint Rita of Cascia, Religious",
+  "wiki": "Rita of Cascia",
+  "wikiTa": "ரீட்டா (புனிதர்)"
+ },
+ "StPhilipNeri": {
+  "name": "Saint Philip Neri, Priest",
+  "wiki": "Philip Neri",
+  "wikiTa": "பிலிப்பு நேரி"
+ },
+ "StAugustineCanterbury": {
+  "name": "Saint Augustine of Canterbury, Bishop",
+  "wiki": "Augustine of Canterbury",
+  "wikiTa": null
+ },
+ "StPaulVI": {
+  "name": "Saint Paul VI, Pope",
+  "wiki": "Pope Paul VI",
+  "wikiTa": "ஆறாம் பவுல் (திருத்தந்தை)"
+ },
+ "StJustinMartyr": {
+  "name": "Saint Justin Martyr",
+  "wiki": "Justin Martyr",
+  "wikiTa": null
+ },
+ "StsMarcellinusPeter": {
+  "name": "Saints Marcellinus and Peter, Martyrs",
+  "wiki": "Marcellinus and Peter",
+  "wikiTa": null
+ },
+ "StsCharlesLwanga": {
+  "name": "Saint Charles Lwanga and Companions, Martyrs",
+  "wiki": "Charles Lwanga",
+  "wikiTa": null
+ },
+ "StBoniface": {
+  "name": "Saint Boniface, Bishop and Martyr",
+  "wiki": "Saint Boniface",
+  "wikiTa": null
+ },
+ "StNorbert": {
+  "name": "Saint Norbert, Bishop",
+  "wiki": "Norbert of Xanten",
+  "wikiTa": null
+ },
+ "StEphrem": {
+  "name": "Saint Ephrem, Deacon and Doctor of the Church",
+  "wiki": "Ephrem the Syrian",
+  "wikiTa": "சிரியனான எபிரேம்"
+ },
+ "StBarnabasAp": {
+  "name": "Saint Barnabas the Apostle",
+  "wiki": "Barnabas",
+  "wikiTa": "பர்னபா"
+ },
+ "StAnthonyPadua": {
+  "name": "Saint Anthony of Padua, Priest and Doctor of the Church",
+  "wiki": "Anthony of Padua",
+  "wikiTa": "பதுவை நகர அந்தோனியார்"
+ },
+ "StRomuald": {
+  "name": "Saint Romuald, Abbot",
+  "wiki": "Romuald",
+  "wikiTa": null
+ },
+ "StPaulinusNola": {
+  "name": "Saint Paulinus of Nola, Bishop",
+  "wiki": "Paulinus of Nola",
+  "wikiTa": null
+ },
+ "StsJohnFisherThomasMore": {
+  "name": "Saints John Fisher, Bishop, and Thomas More, Martyrs",
+  "wiki": "Thomas More",
+  "wikiTa": "தாமஸ் மோர்"
+ },
+ "NativityJohnBaptist": {
+  "name": "The Nativity of Saint John the Baptist",
+  "wiki": "Nativity of John the Baptist",
+  "wikiTa": null
+ },
+ "StCyrilAlexandria": {
+  "name": "Saint Cyril of Alexandria, Bishop and Doctor of the Church",
+  "wiki": "Cyril of Alexandria",
+  "wikiTa": "அலெக்சாந்திரியா நகர சிரில்"
+ },
+ "StsPeterPaulAp": {
+  "name": "Saints Peter and Paul, Apostles",
+  "wiki": "Saint Peter",
+  "wikiTa": "பேதுரு (திருத்தூதர்)"
+ },
+ "FirstMartyrsRome": {
+  "name": "The First Martyrs of the Holy Roman Church",
+  "wiki": null,
+  "wikiTa": null
+ },
+ "StThomasAp": {
+  "name": "Saint Thomas the Apostle",
+  "wiki": "Thomas the Apostle",
+  "wikiTa": "தோமா (திருத்தூதர்)"
+ },
+ "StElizabethPortugal": {
+  "name": "Saint Elizabeth of Portugal",
+  "wiki": "Elizabeth of Portugal",
+  "wikiTa": null
+ },
+ "StMariaGoretti": {
+  "name": "Saint Maria Goretti, Virgin and Martyr",
+  "wiki": "Maria Goretti",
+  "wikiTa": "மரியா கொரெற்றி"
+ },
+ "StAugustineZhaoRong": {
+  "name": "Saint Augustine Zhao Rong, Priest, and Companions, Martyrs",
+  "wiki": "Augustine Zhao Rong",
+  "wikiTa": null
+ },
+ "StBenedict": {
+  "name": "Saint Benedict, Abbot",
+  "wiki": "Benedict of Nursia",
+  "wikiTa": "நூர்சியாவின் பெனடிக்ட்"
+ },
+ "StHenry": {
+  "name": "Saint Henry",
+  "wiki": "Henry II, Holy Roman Emperor",
+  "wikiTa": null
+ },
+ "StCamillusDeLellis": {
+  "name": "Saint Camillus de Lellis, Priest",
+  "wiki": "Camillus de Lellis",
+  "wikiTa": null
+ },
+ "StBonaventure": {
+  "name": "Saint Bonaventure, Bishop and Doctor of the Church",
+  "wiki": "Bonaventure",
+  "wikiTa": "பொனெவெந்தூர்"
+ },
+ "OurLadyOfMountCarmel": {
+  "name": "Our Lady of Mount Carmel",
+  "wiki": "Our Lady of Mount Carmel",
+  "wikiTa": "கார்மேல் அன்னை"
+ },
+ "StApollinaris": {
+  "name": "Saint Apollinaris, Bishop and Martyr",
+  "wiki": "Apollinaris of Ravenna",
+  "wikiTa": null
+ },
+ "StLawrenceBrindisi": {
+  "name": "Saint Lawrence of Brindisi, Priest and Doctor of the Church",
+  "wiki": "Lawrence of Brindisi",
+  "wikiTa": "பிரின்டிசி நகர லாரன்சு"
+ },
+ "StMaryMagdalene": {
+  "name": "Saint Mary Magdalene",
+  "wiki": "Mary Magdalene",
+  "wikiTa": "மகதலேனா மரியாள்"
+ },
+ "StBridget": {
+  "name": "Saint Bridget, Religious",
+  "wiki": "Bridget of Sweden",
+  "wikiTa": null
+ },
+ "StSharbelMakhluf": {
+  "name": "Saint Sharbel Makhluf, Hermit",
+  "wiki": "Charbel Makhlouf",
+  "wikiTa": "சார்பெல் மக்லூஃப்"
+ },
+ "StJamesAp": {
+  "name": "Saint James, Apostle",
+  "wiki": "James the Great",
+  "wikiTa": "செபதேயுவின் மகன் யாக்கோபு"
+ },
+ "StMartha": {
+  "name": "Saint Martha",
+  "wiki": "Martha",
+  "wikiTa": "மார்த்தா"
+ },
+ "StPeterChrysologus": {
+  "name": "Saint Peter Chrysologus, Bishop and Doctor of the Church",
+  "wiki": "Peter Chrysologus",
+  "wikiTa": null
+ },
+ "StIgnatiusLoyola": {
+  "name": "Saint Ignatius of Loyola, Priest",
+  "wiki": "Ignatius of Loyola",
+  "wikiTa": "லொயோலா இஞ்ஞாசி"
+ },
+ "StAlphonsusMariaDeLiguori": {
+  "name": "Saint Alphonsus Mary Liguori, Bishop and Doctor of the Church",
+  "wiki": "Alphonsus Liguori",
+  "wikiTa": "அல்போன்ஸ் மரிய லிகோரி"
+ },
+ "StJeanVianney": {
+  "name": "Saint John Mary Vianney, Priest",
+  "wiki": "John Vianney",
+  "wikiTa": "ஜான் வியான்னி"
+ },
+ "DedicationStMaryMajor": {
+  "name": "The Dedication of the Basilica of Saint Mary Major",
+  "wiki": "Dedication of the Basilica of Saint Mary Major",
+  "wikiTa": null
+ },
+ "Transfiguration": {
+  "name": "The Transfiguration of the Lord",
+  "wiki": "Transfiguration of Jesus",
+  "wikiTa": "இயேசு தோற்றம் மாறுதல்"
+ },
+ "StSixtusIIPope": {
+  "name": "Saint Sixtus II, Pope, and Companions, Martyrs",
+  "wiki": "Pope Sixtus II",
+  "wikiTa": "இரண்டாம் சிக்ஸ்துஸ் (திருத்தந்தை)"
+ },
+ "StCajetan": {
+  "name": "Saint Cajetan, Priest",
+  "wiki": "Saint Cajetan",
+  "wikiTa": null
+ },
+ "StDominic": {
+  "name": "Saint Dominic, Priest",
+  "wiki": "Dominic de Guzmán",
+  "wikiTa": "புனித தோமினிக்"
+ },
+ "StLawrenceDeacon": {
+  "name": "Saint Lawrence, Deacon and Martyr",
+  "wiki": "Saint Lawrence",
+  "wikiTa": "புனித லாரன்சு"
+ },
+ "StClare": {
+  "name": "Saint Clare, Virgin",
+  "wiki": "Clare of Assisi",
+  "wikiTa": "அசிசியின் புனித கிளாரா"
+ },
+ "StJaneFrancesDeChantal": {
+  "name": "Saint Jane Frances de Chantal, Religious",
+  "wiki": "Jane Frances de Chantal",
+  "wikiTa": null
+ },
+ "StsPontianHippolytus": {
+  "name": "Saints Pontian, Pope, and Hippolytus, Priest, Martyrs",
+  "wiki": "Pope Pontian",
+  "wikiTa": "போன்தியன் (திருத்தந்தை)"
+ },
+ "StMaximilianKolbe": {
+  "name": "Saint Maximilian Mary Kolbe, Priest and Martyr",
+  "wiki": "Maximilian Kolbe",
+  "wikiTa": "மாக்சிமிலியன் கோல்பே"
+ },
+ "Assumption": {
+  "name": "The Assumption of the Blessed Virgin Mary",
+  "wiki": "Assumption of Mary",
+  "wikiTa": "மரியாவின் விண்ணேற்பு"
+ },
+ "StJohnEudes": {
+  "name": "Saint John Eudes, Priest",
+  "wiki": "John Eudes",
+  "wikiTa": null
+ },
+ "StBernardClairvaux": {
+  "name": "Saint Bernard, Abbot and Doctor of the Church",
+  "wiki": "Bernard of Clairvaux",
+  "wikiTa": "கிலேரிவாக்ஸ் நகர பெர்நாது"
+ },
+ "StPiusX": {
+  "name": "Saint Pius X, Pope",
+  "wiki": "Pope Pius X",
+  "wikiTa": "பத்தாம் பயஸ் (திருத்தந்தை)"
+ },
+ "QueenshipMary": {
+  "name": "The Queenship of the Blessed Virgin Mary",
+  "wiki": "Queen of Heaven",
+  "wikiTa": "விண்ணக அரசி"
+ },
+ "StBartholomewAp": {
+  "name": "Saint Bartholomew, Apostle",
+  "wiki": "Bartholomew the Apostle",
+  "wikiTa": "பர்த்தலமேயு (திருத்தூதர்)"
+ },
+ "StLouis": {
+  "name": "Saint Louis",
+  "wiki": "Louis IX of France",
+  "wikiTa": null
+ },
+ "StJosephCalasanz": {
+  "name": "Saint Joseph Calasanz, Priest",
+  "wiki": "Joseph Calasanz",
+  "wikiTa": null
+ },
+ "StMonica": {
+  "name": "Saint Monica",
+  "wiki": "Saint Monica",
+  "wikiTa": "ஹிப்போவின் மோனிக்கா"
+ },
+ "StAugustineHippo": {
+  "name": "Saint Augustine, Bishop and Doctor of the Church",
+  "wiki": "Augustine of Hippo",
+  "wikiTa": "ஹிப்போவின் அகஸ்டீன்"
+ },
+ "BeheadingJohnBaptist": {
+  "name": "The Beheading of Saint John the Baptist, Martyr",
+  "wiki": "Beheading of John the Baptist",
+  "wikiTa": null
+ },
+ "StGregoryGreat": {
+  "name": "Saint Gregory the Great, Pope and Doctor of the Church",
+  "wiki": "Pope Gregory I",
+  "wikiTa": "முதலாம் கிரகோரி (திருத்தந்தை)"
+ },
+ "StMotherTeresa": {
+  "name": "Saint Teresa of Calcutta, Virgin",
+  "wiki": "Mother Teresa",
+  "wikiTa": "அன்னை தெரேசா"
+ },
+ "NativityVirginMary": {
+  "name": "The Nativity of the Blessed Virgin Mary",
+  "wiki": "Nativity of Mary",
+  "wikiTa": "மரியாவின் பிறப்பு"
+ },
+ "StPeterClaver": {
+  "name": "Saint Peter Claver, Priest",
+  "wiki": "Peter Claver",
+  "wikiTa": null
+ },
+ "HolyNameMary": {
+  "name": "The Holy Name of the Blessed Virgin Mary",
+  "wiki": "Most Holy Name of the Blessed Virgin Mary",
+  "wikiTa": null
+ },
+ "ExaltationCross": {
+  "name": "Exaltation of the Holy Cross",
+  "wiki": "Feast of the Cross",
+  "wikiTa": null
+ },
+ "OurLadyOfSorrows": {
+  "name": "Our Lady of Sorrows",
+  "wiki": "Our Lady of Sorrows",
+  "wikiTa": "வியாகுல அன்னை"
+ },
+ "StsCorneliusCyprian": {
+  "name": "Saints Cornelius, Pope, and Cyprian, Bishop, Martyrs",
+  "wiki": "Cyprian",
+  "wikiTa": null
+ },
+ "StRobertBellarmine": {
+  "name": "Saint Robert Bellarmine, Bishop and Doctor of the Church",
+  "wiki": "Robert Bellarmine",
+  "wikiTa": "ராபர்ட் பெல்லார்மின்"
+ },
+ "StHildegardBingen": {
+  "name": "Saint Hildegard of Bingen, Virgin and Doctor of the Church",
+  "wiki": "Hildegard of Bingen",
+  "wikiTa": "பிங்கெனின் ஹில்டெகார்ட்"
+ },
+ "StJanuarius": {
+  "name": "Saint Januarius, Bishop and Martyr",
+  "wiki": "Januarius",
+  "wikiTa": "ஜனுவாரியுஸ்"
+ },
+ "StMatthewEvangelist": {
+  "name": "Saint Matthew, Apostle and Evangelist",
+  "wiki": "Matthew the Apostle",
+  "wikiTa": "மத்தேயு (திருத்தூதர்)"
+ },
+ "StPioPietrelcina": {
+  "name": "Saint Pius of Pietrelcina, Priest",
+  "wiki": "Padre Pio",
+  "wikiTa": "பியட்ரல்சினாவின் பியோ"
+ },
+ "StsCosmasDamian": {
+  "name": "Saints Cosmas and Damian, Martyrs",
+  "wiki": "Cosmas and Damian",
+  "wikiTa": "புனிதர்கள் கோஸ்மாஸ் மற்றும் தமியான்"
+ },
+ "StWenceslaus": {
+  "name": "Saint Wenceslaus, Martyr",
+  "wiki": "Wenceslaus I, Duke of Bohemia",
+  "wikiTa": "முதலாம் வென்செஸ்லாஸ்"
+ },
+ "StsLawrenceRuiz": {
+  "name": "Saint Lawrence Ruiz and Companions, Martyrs",
+  "wiki": "Lorenzo Ruiz",
+  "wikiTa": null
+ },
+ "StsArchangels": {
+  "name": "Saints Michael, Gabriel and Raphael, Archangels",
+  "wiki": "Michael (archangel)",
+  "wikiTa": "மிக்கேல் (அதிதூதர்)"
+ },
+ "StJerome": {
+  "name": "Saint Jerome, Priest and Doctor of the Church",
+  "wiki": "Jerome",
+  "wikiTa": "ஜெரோம்"
+ },
+ "StThereseChildJesus": {
+  "name": "Saint Thérèse of the Child Jesus, Virgin and Doctor of the Church",
+  "wiki": "Thérèse of Lisieux",
+  "wikiTa": "லிசியே நகரின் தெரேசா"
+ },
+ "GuardianAngels": {
+  "name": "The Holy Guardian Angels",
+  "wiki": "Guardian angel",
+  "wikiTa": null
+ },
+ "StFaustinaKowalska": {
+  "name": "Saint Faustina Kowalska",
+  "wiki": "Faustina Kowalska",
+  "wikiTa": "மரிய பவுஸ்தீனா கோவால்ஸ்கா"
+ },
+ "StBruno": {
+  "name": "Saint Bruno, Priest",
+  "wiki": "Bruno of Cologne",
+  "wikiTa": null
+ },
+ "OurLadyOfTheRosary": {
+  "name": "Our Lady of the Rosary",
+  "wiki": "Our Lady of the Rosary",
+  "wikiTa": "செபமாலை அன்னை"
+ },
+ "StDenis": {
+  "name": "Saint Denis, Bishop, and Companions, Martyrs",
+  "wiki": "Denis of Paris",
+  "wikiTa": null
+ },
+ "StJohnLeonardi": {
+  "name": "Saint John Leonardi, Priest",
+  "wiki": "John Leonardi",
+  "wikiTa": "புனித ஜான் லியோனார்தி"
+ },
+ "StJohnNewman": {
+  "name": "Saint John Henry Newman, Priest and Doctor of the Church",
+  "wiki": "John Henry Newman",
+  "wikiTa": "ஜான் ஹென்றி நியூமன்"
+ },
+ "StCallistusIPope": {
+  "name": "Saint Callistus I, Pope and Martyr",
+  "wiki": "Pope Callixtus I",
+  "wikiTa": "முதலாம் கலிஸ்டஸ் (திருத்தந்தை)"
+ },
+ "StTeresaJesus": {
+  "name": "Saint Teresa of Jesus, Virgin and Doctor of the Church",
+  "wiki": "Teresa of Ávila",
+  "wikiTa": "அவிலாவின் புனித தெரேசா"
+ },
+ "StHedwig": {
+  "name": "Saint Hedwig, Religious",
+  "wiki": "Hedwig of Silesia",
+  "wikiTa": null
+ },
+ "StMargaretAlacoque": {
+  "name": "Saint Margaret Mary Alacoque, Virgin",
+  "wiki": "Margaret Mary Alacoque",
+  "wikiTa": "மார்கரெட் மரி அலக்கோக்"
+ },
+ "StIgnatiusAntioch": {
+  "name": "Saint Ignatius of Antioch, Bishop and Martyr",
+  "wiki": "Ignatius of Antioch",
+  "wikiTa": "அந்தியோக்கு இஞ்ஞாசியார்"
+ },
+ "StsJeanBrebeuf": {
+  "name": "Saints John de Brébeuf and Isaac Jogues, Priests, and Companions, Martyrs",
+  "wiki": "Jean de Brébeuf",
+  "wikiTa": null
+ },
+ "StPaulCross": {
+  "name": "Saint Paul of the Cross, Priest",
+  "wiki": "Paul of the Cross",
+  "wikiTa": "சிலுவையின் புனித பவுல்"
+ },
+ "StJohnPaulII": {
+  "name": "Saint John Paul II, Pope",
+  "wiki": "Pope John Paul II",
+  "wikiTa": "திருத்தந்தை இரண்டாம் அருள் சின்னப்பர்"
+ },
+ "StJohnCapistrano": {
+  "name": "Saint John of Capestrano, Priest",
+  "wiki": "John of Capistrano",
+  "wikiTa": null
+ },
+ "StAnthonyMaryClaret": {
+  "name": "Saint Anthony Mary Claret, Bishop",
+  "wiki": "Anthony Mary Claret",
+  "wikiTa": "அந்தோனி மரிய கிளாரட்"
+ },
+ "StSimonStJudeAp": {
+  "name": "Saints Simon and Jude, Apostles",
+  "wiki": "Jude the Apostle",
+  "wikiTa": "யூதா ததேயு (திருத்தூதர்)"
+ },
+ "AllSaints": {
+  "name": "All Saints",
+  "wiki": "All Saints' Day",
+  "wikiTa": "புனிதர் அனைவர் பெருவிழா"
+ },
+ "AllSouls": {
+  "name": "The Commemoration of all the Faithful Departed (All Souls' Day)",
+  "wiki": "All Souls' Day",
+  "wikiTa": "இறந்த விசுவாசிகள் அனைவரின் நினைவு நாள்"
+ },
+ "StMartinPorres": {
+  "name": "Saint Martin de Porres, Religious",
+  "wiki": "Martin de Porres",
+  "wikiTa": "மார்டின் தெ போரஸ்"
+ },
+ "StCharlesBorromeo": {
+  "name": "Saint Charles Borromeo, Bishop",
+  "wiki": "Charles Borromeo",
+  "wikiTa": "சார்லஸ் பொரோமெயோ"
+ },
+ "DedicationLateran": {
+  "name": "The Dedication of the Lateran Basilica",
+  "wiki": "Dedication of the Lateran Basilica",
+  "wikiTa": null
+ },
+ "StLeoGreat": {
+  "name": "Saint Leo the Great, Pope and Doctor of the Church",
+  "wiki": "Pope Leo I",
+  "wikiTa": "முதலாம் லியோ (திருத்தந்தை)"
+ },
+ "StMartinTours": {
+  "name": "Saint Martin of Tours, Bishop",
+  "wiki": "Martin of Tours",
+  "wikiTa": "மார்ட்டின் (தூர் நகர்)"
+ },
+ "StJosaphat": {
+  "name": "Saint Josaphat, Bishop and Martyr",
+  "wiki": "Josaphat Kuntsevych",
+  "wikiTa": "யோசபாத்து"
+ },
+ "StMargaretScotland": {
+  "name": "Saint Margaret of Scotland",
+  "wiki": "Saint Margaret of Scotland",
+  "wikiTa": null
+ },
+ "StGertrudeGreat": {
+  "name": "Saint Gertrude the Great, Virgin",
+  "wiki": "Gertrude the Great",
+  "wikiTa": null
+ },
+ "StElizabethHungary": {
+  "name": "Saint Elizabeth of Hungary, Religious",
+  "wiki": "Elizabeth of Hungary",
+  "wikiTa": null
+ },
+ "DedicationStsPeterPaul": {
+  "name": "The Dedication of the Basilicas of Saints Peter and Paul, Apostles",
+  "wiki": "St. Peter's Basilica",
+  "wikiTa": "புனித பேதுரு பேராலயம்"
+ },
+ "PresentationMary": {
+  "name": "The Presentation of the Blessed Virgin Mary",
+  "wiki": "Presentation of Mary",
+  "wikiTa": "மரியாவைக் காணிக்கையாக அர்ப்பணித்தல்"
+ },
+ "StClementIPope": {
+  "name": "Saint Clement I, Pope and Martyr",
+  "wiki": "Clement of Rome",
+  "wikiTa": "முதலாம் கிளமெண்ட் (திருத்தந்தை)"
+ },
+ "StColumban": {
+  "name": "Saint Columban, Religious",
+  "wiki": "Columbanus",
+  "wikiTa": null
+ },
+ "StAndrewDungLac": {
+  "name": "Saint Andrew Dũng-Lạc, Priest, and Companions, Martyrs",
+  "wiki": "Andrew Dũng-Lạc",
+  "wikiTa": null
+ },
+ "StCatherineAlexandria": {
+  "name": "Saint Catherine of Alexandria, Virgin and Martyr",
+  "wiki": "Catherine of Alexandria",
+  "wikiTa": null
+ },
+ "StAndrewAp": {
+  "name": "Saint Andrew, Apostle",
+  "wiki": "Andrew the Apostle",
+  "wikiTa": "அந்திரேயா (திருத்தூதர்)"
+ },
+ "StFrancisXavier": {
+  "name": "Saint Francis Xavier, Priest",
+  "wiki": "Francis Xavier",
+  "wikiTa": "பிரான்சிஸ் சவேரியார்"
+ },
+ "StJohnDamascene": {
+  "name": "Saint John Damascene, Priest and Doctor of the Church",
+  "wiki": "John of Damascus",
+  "wikiTa": "தமாஸ்கஸ் நகர யோவான்"
+ },
+ "StAmbrose": {
+  "name": "Saint Ambrose, Bishop and Doctor of the Church",
+  "wiki": "Ambrose",
+  "wikiTa": "அம்புரோசு"
+ },
+ "ImmaculateConception": {
+  "name": "The Immaculate Conception of the Blessed Virgin Mary",
+  "wiki": "Immaculate Conception",
+  "wikiTa": "அமலோற்பவ அன்னை"
+ },
+ "JuanDiego": {
+  "name": "Saint Juan Diego Cuauhtlatoatzin",
+  "wiki": "Juan Diego",
+  "wikiTa": null
+ },
+ "OurLadyOfLoreto": {
+  "name": "Blessed Virgin Mary of Loreto",
+  "wiki": "Basilica della Santa Casa",
+  "wikiTa": null
+ },
+ "StDamasusIPope": {
+  "name": "Saint Damasus I, Pope",
+  "wiki": "Pope Damasus I",
+  "wikiTa": "முதலாம் தாமசுஸ் (திருத்தந்தை)"
+ },
+ "OurLadyOfGuadalupe": {
+  "name": "Our Lady of Guadalupe",
+  "wiki": "Our Lady of Guadalupe",
+  "wikiTa": "குவாதலூப்பே அன்னை"
+ },
+ "StJohnCross": {
+  "name": "Saint John of the Cross, Priest and Doctor of the Church",
+  "wiki": "John of the Cross",
+  "wikiTa": "சிலுவையின் புனித யோவான்"
+ },
+ "StStephenProtomartyr": {
+  "name": "Saint Stephen, The First Martyr",
+  "wiki": "Saint Stephen",
+  "wikiTa": "ஸ்தேவான் (புனிதர்)"
+ },
+ "HolyInnocents": {
+  "name": "The Holy Innocents, Martyrs",
+  "wiki": "Massacre of the Innocents",
+  "wikiTa": "மாசில்லா குழந்தைகள் படுகொலை"
+ }
+}

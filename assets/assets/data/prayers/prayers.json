@@ -1,0 +1,1237 @@
+{
+ "version": 1,
+ "prayers": [
+  {
+   "id": "sign_of_cross",
+   "category": "common",
+   "title": {
+    "en": "Sign of the Cross",
+    "ta": "சிலுவை அடையாளம்"
+   },
+   "body": {
+    "en": [
+     "In the name of the Father, and of the Son, and of the Holy Spirit. Amen."
+    ],
+    "ta": [
+     "தந்தை, மகன், தூய ஆவியின் பெயராலே. ஆமென்."
+    ]
+   },
+   "source": {
+    "en": "Traditional Catholic text (public domain)",
+    "ta": "FIC — friendsinchrist.in"
+   }
+  },
+  {
+   "id": "our_father",
+   "category": "common",
+   "title": {
+    "en": "Our Father",
+    "ta": "இயேசு கற்பித்த செபம்"
+   },
+   "body": {
+    "en": [
+     "Our Father, who art in heaven, hallowed be thy name; thy kingdom come; thy will be done on earth as it is in heaven. Give us this day our daily bread; and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil. Amen."
+    ],
+    "ta": [
+     "விண்ணுலகில் இருக்கின்ற எங்கள் தந்தையே! உமது பெயர் தூயது எனப் போற்றப்பெறுக! உமது ஆட்சி வருக! உமது திருவுளம் விண்ணுலகில் நிறைவேறுவது போல மண்ணுலகிலும் நிறைவேறுக! எங்கள் அன்றாட உணவை இன்று எங்களுக்குத் தாரும். எங்களுக்கு எதிராகக் குற்றம் செய்வோரை நாங்கள் மன்னிப்பது போல, எங்கள் குற்றங்களை மன்னியும். எங்களைச் சோதனைக்கு உட்படுத்தாதேயும், தீமையிலிருந்து எங்களை விடுவித்தருளும். ஆமென்."
+    ]
+   },
+   "source": {
+    "en": "Traditional Catholic text (public domain)",
+    "ta": "FIC — friendsinchrist.in (TNBCLC wording)"
+   },
+   "traditionalTa": [
+    "பரலோகத்தில் இருக்கிற எங்கள் பிதாவே, உம்முடைய நாமம் அர்ச்சிக்கப்படுவதாக. உம்முடைய இராச்சியம் வருக. உம்முடைய சித்தம் பரலோகத்தில் செய்யப்படுவதுபோல பூலோகத்திலும் செய்யப்படுவதாக. எங்கள் அனுதின உணவை எங்களுக்கு இன்று அளித்தருளும். எங்களுக்குத் தீமை செய்தவர்களை நாங்கள் பொறுப்பது போல எங்கள் பாவங்களைப் பொறுத்தருளும். எங்களைச் சோதனையில் விழ விடாதேயும். தீமையில் இருந்து எங்களை இரட்சித்தருளும். ஆமென்."
+   ],
+   "traditionalTaSource": "TCP — tamilcatholicprayers.weebly.com (பரலோக மந்திரம்)"
+  },
+  {
+   "id": "hail_mary",
+   "category": "common",
+   "title": {
+    "en": "Hail Mary",
+    "ta": "அருள் நிறைந்த மரியே"
+   },
+   "body": {
+    "en": [
+     "Hail Mary, full of grace, the Lord is with thee; blessed art thou among women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen."
+    ],
+    "ta": [
+     "அருள் நிறைந்த மரியே வாழ்க! ஆண்டவர் உம்முடனே. பெண்களுக்குள் ஆசி பெற்றவர் நீரே. உம்முடைய திருவயிற்றின் கனியாகிய இயேசுவும் ஆசி பெற்றவரே. புனித மரியே, இறைவனின் தாயே, பாவிகளாய் இருக்கிற எங்களுக்காக இப்பொழுதும் எங்கள் இறப்பின் வேளையிலும் வேண்டிக்கொள்ளும். ஆமென்."
+    ]
+   },
+   "source": {
+    "en": "Traditional Catholic text (public domain)",
+    "ta": "FIC — friendsinchrist.in (TNBCLC wording)"
+   }
+  },
+  {
+   "id": "glory_be",
+   "category": "common",
+   "title": {
+    "en": "Glory Be",
+    "ta": "மூவொரு கடவுள் புகழ்"
+   },
+   "body": {
+    "en": [
+     "Glory be to the Father, and to the Son, and to the Holy Spirit; as it was in the beginning, is now, and ever shall be, world without end. Amen."
+    ],
+    "ta": [
+     "தந்தைக்கும் மகனுக்கும் தூய ஆவியாருக்கும் மாட்சி உண்டாகுக. தொடக்கத்தில் இருந்தது போல இப்பொழுதும் எப்பொழுதும் என்றென்றும் இருப்பதாக. ஆமென்."
+    ]
+   },
+   "source": {
+    "en": "Traditional Catholic text (public domain)",
+    "ta": "FIC — friendsinchrist.in"
+   }
+  },
+  {
+   "id": "apostles_creed",
+   "category": "common",
+   "title": {
+    "en": "Apostles' Creed",
+    "ta": "நம்பிக்கை அறிக்கை"
+   },
+   "body": {
+    "en": [
+     "I believe in God, the Father almighty, Creator of heaven and earth, and in Jesus Christ, his only Son, our Lord, who was conceived by the Holy Spirit, born of the Virgin Mary, suffered under Pontius Pilate, was crucified, died and was buried; he descended into hell; on the third day he rose again from the dead; he ascended into heaven, and is seated at the right hand of God the Father almighty; from there he will come to judge the living and the dead. I believe in the Holy Spirit, the holy catholic Church, the communion of saints, the forgiveness of sins, the resurrection of the body, and life everlasting. Amen."
+    ],
+    "ta": [
+     "விண்ணகத்தையும் மண்ணகத்தையும் படைத்த எல்லாம் வல்ல தந்தையாகிய கடவுளை நம்புகின்றேன். அவருடைய ஒரே மகனாகிய நம் ஆண்டவர் இயேசு கிறிஸ்துவை நம்புகின்றேன். இவர் தூய ஆவியால் கருவுற்று கன்னி மரியாவிடமிருந்து பிறந்தார். பொந்தியு பிலாத்துவின் அதிகாரத்தில் பாடுபட்டு சிலுவையில் அறையப்பட்டு இறந்து, அடக்கம் செய்யப்பட்டார். பாதாளத்தில் இறங்கி மூன்றாம் நாள் இறந்தோரிடமிருந்து உயிர்த்தெழுந்தார். விண்ணகத்துக்கு எழுந்தருளி எல்லாம் வல்ல தந்தையாகிய கடவுளின் வலப் பக்கத்தில் வீற்றிருக்கின்றார். அங்கிருந்து வாழ்வோருக்கும் இறந்தோருக்கும் தீர்ப்பு வழங்க வருவார். தூய ஆவியாரை நம்புகின்றேன். புனித, கத்தோலிக்கத் திரு அவையை நம்புகின்றேன். புனிதர்களின் உறவு ஒன்றிப்பை நம்புகின்றேன். பாவமன்னிப்பை நம்புகின்றேன். உடலின் உயிர்ப்பை நம்புகின்றேன். நிலைவாழ்வை நம்புகின்றேன். ஆமென்."
+    ]
+   },
+   "source": {
+    "en": "Traditional Catholic text (public domain)",
+    "ta": "FIC — friendsinchrist.in (TNBCLC wording)"
+   }
+  },
+  {
+   "id": "fatima",
+   "category": "common",
+   "title": {
+    "en": "Fatima Prayer",
+    "ta": "பாத்திமா செபம்"
+   },
+   "body": {
+    "en": [
+     "O my Jesus, forgive us our sins, save us from the fires of hell; lead all souls to heaven, especially those in most need of thy mercy. Amen."
+    ],
+    "ta": [
+     "ஓ என் இயேசுவே! எங்கள் பாவங்களைப் பொறுத்தருளும். எங்களை நரக நெருப்பிலிருந்து மீட்டருளும். எல்லாரையும் விண்ணுலகப் பாதையில் நடத்தியருளும். உமது இரக்கம் யாருக்கு அதிகம் தேவையோ, அவர்களுக்குச் சிறப்பான உதவி புரியும். ஆமென்."
+    ]
+   },
+   "source": {
+    "en": "Traditional Catholic text (public domain)",
+    "ta": "BIT — bibleintamil.com"
+   }
+  },
+  {
+   "id": "hail_holy_queen",
+   "category": "marian",
+   "title": {
+    "en": "Hail, Holy Queen",
+    "ta": "கிருபை தயாபத்து மந்திரம்"
+   },
+   "body": {
+    "en": [
+     "Hail, holy Queen, Mother of mercy, our life, our sweetness and our hope. To thee do we cry, poor banished children of Eve; to thee do we send up our sighs, mourning and weeping in this valley of tears. Turn then, most gracious advocate, thine eyes of mercy toward us; and after this our exile, show unto us the blessed fruit of thy womb, Jesus. O clement, O loving, O sweet Virgin Mary.",
+     "Pray for us, O holy Mother of God, that we may be made worthy of the promises of Christ. Amen."
+    ],
+    "ta": [
+     "கிருபை தயாபத்துக்கு மாதாவாயிருக்கிற எங்கள் இராக்கினியே வாழ்க! எங்கள் சீவியமே, எங்கள் தஞ்சமே, எங்கள் மதுரமே வாழ்க! பரதேசிகளாயிருக்கிற நாங்கள் ஏவையின் மக்கள், உம்மைப் பார்த்துக் கூப்பிடுகிறோம். இந்தக் கண்ணீர்க் கணவாயிலே நின்று பிரலாபித்தழுது, உம்மை நோக்கிப் பெருமூச்சு விடுகிறோம். ஆதலால் எங்களுக்காக வேண்டி மன்றாடுகிற தாயே, உம்முடைய தயாளமுள்ள திருக்கண்களை எங்கள் பேரில் திருப்பியருளும். இதன்றியே நாங்கள் இந்தப் பரதேசம் கடந்த பிற்பாடு, உம்முடைய திருவயிற்றின் கனியாகிய சேசுநாதருடைய பிரத்தியட்சமான தரிசனத்தை எங்களுக்குத் தந்தருளும். கிருபாகரியே, தயாபரியே, பேரின்ப இரசமுள்ள கன்னி மரியாயே.",
+     "சேசுக்கிறிஸ்துநாதருடைய திருவாக்குத் தத்தங்களுக்கு நாங்கள் பாத்திரவான்களாயிருக்கத் தக்கதாக, சர்வேசுரனுடைய பரிசுத்த மாதாவே எங்களுக்காக வேண்டிக் கொள்ளும்."
+    ]
+   },
+   "source": {
+    "en": "Traditional Catholic text (public domain)",
+    "ta": "CT — catholictamil.com (கிருபை தயாபத்து மந்திரம்)"
+   }
+  },
+  {
+   "id": "memorare",
+   "category": "marian",
+   "title": {
+    "en": "The Memorare",
+    "ta": "மிகவும் இரக்கமுள்ள தாயே"
+   },
+   "body": {
+    "en": [
+     "Remember, O most gracious Virgin Mary, that never was it known that anyone who fled to thy protection, implored thy help, or sought thine intercession was left unaided. Inspired by this confidence, I fly unto thee, O Virgin of virgins, my mother; to thee do I come, before thee I stand, sinful and sorrowful. O Mother of the Word Incarnate, despise not my petitions, but in thy mercy hear and answer me. Amen."
+    ],
+    "ta": [
+     "மிகவும் இரக்கமுள்ள தாயே! உமது அடைக்கலமாக ஓடி வந்து, உம்முடைய உபகார சகாயங்களை இரந்து, உம்முடைய மன்றாட்டுகளின் உதவியைக் கேட்ட ஒருவனாகிலும் உம்மால் கைவிடப்பட்டதாக ஒரு போதும் உலகத்தில் சொல்லக் கேள்விப்பட்டதில்லை என்று நினைத்தருளும். கன்னியருடைய இராக்கினியான கன்னிகையே, தயையுள்ள தாயே, இப்படிப்பட்ட நம்பிக்கையால் ஏவப்பட்டு உம்முடைய திருப்பாதத்தை அண்டி வருகிறேன். பெருமூச்செறிந்து அழுது பாவியாகிய நான் உமது தயாளத்துக்குக் காத்துக்கொண்டு உமது சமூகத்திலே நிற்கிறேன். அவதரித்த வார்த்தையின் தாயே! என் மன்றாட்டைப் புறக்கணியாமல் தயாபரியாய்க் கேட்டுத் தந்தருளும். ஆமென்."
+    ]
+   },
+   "source": {
+    "en": "Traditional Catholic text (public domain)",
+    "ta": "HD — holydivine.com"
+   }
+  },
+  {
+   "id": "act_of_contrition",
+   "category": "common",
+   "title": {
+    "en": "Act of Contrition",
+    "ta": "உத்தம மனஸ்தாப செபம்"
+   },
+   "body": {
+    "en": [
+     "O my God, I am heartily sorry for having offended thee, and I detest all my sins because of thy just punishments, but most of all because they offend thee, my God, who art all good and deserving of all my love. I firmly resolve, with the help of thy grace, to sin no more and to avoid the near occasions of sin. Amen."
+    ],
+    "ta": [
+     "சர்வேசுரா சுவாமி, தேவரீர் அளவில்லாத சகல நன்மையும் கிருபையும் நிறைந்தவராகையால், எல்லாவற்றிற்கும் மேலாக உம்மை நான் முழு மனதோடு நேசிக்கிறேன். இப்படிப்பட்ட தேவரீருக்குப் பொருந்தாத பாவங்களைச் செய்தேனே என்று மிகவும் மனம் நொந்து மெத்த மனஸ்தாபப்படுகிறேன். எனக்கிதுவே மனஸ்தாபமில்லாமல் வேறே மனஸ்தாபமில்லை. எனக்கிதுவே துக்கமில்லாமல் வேறே துக்கமில்லை. இனிமேல் ஒருபொழுதும் இப்பேர்ப்பட்ட பாவங்களைச் செய்வதில்லை என்று உறுதியான மனதுடனே பிரதிக்ஞை செய்கிறேன். மேலும் எனக்குப் பலன் போதாமையால், இயேசுநாதர் சுவாமி பாடுபட்டுச் சிந்தின திரு இரத்தத்தைப் பார்த்து என் பாவங்களை எல்லாம் பொறுத்து, எனக்கு உம்முடைய வரப்பிரசாதங்களையும் மோட்ச பாக்கியத்தையும் தந்தருளுவீர் என்று முழு மனதோடு நம்பி இருக்கிறேன். ஆமென்."
+    ]
+   },
+   "source": {
+    "en": "Traditional Catholic text (public domain)",
+    "ta": "TCP — tamilcatholicprayers.weebly.com (பொது ஜெபங்கள் 1)"
+   }
+  },
+  {
+   "id": "novena_good_health",
+   "category": "novena",
+   "title": {
+    "en": "Novena to Our Lady of Good Health (Vailankanni)",
+    "ta": "ஆரோக்கிய அன்னை நவநாள் செபம் (வேளாங்கண்ணி)"
+   },
+   "body": {
+    "en": [
+     "O Most Holy Virgin! You were chosen by the Most Adorable Trinity from all eternity to be the most pure Mother of Jesus. O Tender Mother of the afflicted! Grant me under my present necessities that special protection you have promised to those who devoutly commemorate this ineffable joy. Relying on the infinite mercies of your Divine Son, trusting in the promise which he has made that those who ask should receive, and penetrated with confidence in your powerful prayers, I most humbly entreat you to intercede for me. I beg you to obtain for me the favours which I petition for in this novena, if it be the holy will of God to grant them; to ask for me whatever graces I most stand in need of.",
+     "(Here make your request.)",
+     "O Mother of God, accept these salutations in union with the respect and veneration with which the Angel Gabriel first hailed you, \"Full of Grace\".",
+     "(Pray the Hail Mary nine times.)",
+     "I beseech you, O comfortress of the afflicted, by the joy you received when the Word was made flesh, to obtain for me the favours and graces which I have now implored through your powerful intercession. For this end I offer you all the good works which have ever been performed in your honour. I most humbly entreat you, for the love of the amiable Heart of Jesus, with which yours was ever so inflamed, to hear my humble prayers and to obtain my requests. Amen."
+    ],
+    "ta": [
+     "மகா பரிசுத்த கன்னிகையே, இயேசுவின் தாயாராயிருக்குமாறு நித்தியமாக பரிசுத்த மூவொறு கடவுளால் தெரிந்து கொள்ளப்பட்ட தூய மணியே! கடவுளுடைய திருப்புதல்வன் உமது திரு உதரத்தில் அவதாரமான போதும், ஒன்பது மாதமளவாக அவரை உமது மாசனுகாத கருவில் தாங்கிய போதும், நீர் அடைந்த பேரின்பத்தை உமது ஏழை ஊழியனாகிய அடியேன் உமக்கு நினைவூட்டுகிறேன். எனது அன்பினாலும், செபங்களாலும் நீர் அப்போது அனுபவித்த இன்பத்தை மீண்டும் புதிப்பிக்கவும், கூடுமானால் அதிகரிக்கவும் விரும்பிகிறேன்.",
+     "துன்பப்படுகிறவர்களுக்கு இரக்கம் மிகுந்த அன்னையே! நீர் அப்போது அனுபவித்த இப்பெருமகிழ்ச்சியைக் கொண்டாடுபவர்களுக்கு நீர் வாக்களித்துள்ள விசேஷ உதவியையும், பாதுகாப்பையும் எனக்கு இத்துன்ப நேரத்தில் தந்தருளும். உமது தெய்வப் புதல்வனுடைய அளவற்ற வல்லமையில் நம்பிக்கை கொண்டுள்ளேன். கேட்பவருக்கு அளிப்பதாக அவர் தந்த வாக்குறுதியை நினைத்து, உமது பெரும் வல்லமை நிறைந்த மன்றாட்டுக்களில் உறுதி கொண்டுள்ளேன். இந்த நவநாளின் போது நான் செய்யும் விண்ணப்பங்களை கடவுளுடைய திருச்சித்தத்திற்கு ஏற்றவையானால் அவரிடம் பரிந்து பேசி அடைந்து தந்தருளும். நான் கேட்கும் மன்றாட்டுகள் கடவுளுடைய திருவிருப்பத்திற்கு மாறானதாயிருந்தால் எனக்கு எவ்வரம் மிகவும் தேவையோ அதையே அடைந்து தந்தருளும்.",
+     "( இங்கு உம் மன்றாட்டு இன்னதெனச் சொல்லவும் )",
+     "தேவனின் தாயே! இப்போது உமக்கு வணக்கமாக நான் செய்யும் இந்நவநாளை உம்மில் நான் கொண்டிருக்கும் பெரும் நம்பிக்கையை காட்டுவதற்காகவே செய்கிறேன். இயேசு மனிதனான போது உமது திருவுள்ளம் அடைந்த தெய்வீக மகிழ்ச்சியை நினைத்து அதற்கு வணக்கமாக நான் செய்யும் இந்நவநாளையும் இப்போது நான் சொல்லப்போகும் ‘அருள்நிறை’ செபத்தையும் அன்புடன் ஏற்றுக்கொள்ளும்.",
+     "(இங்கு ‘அருள்நிறை’ செபத்தை ஒன்பது முறை சொல்லவும்)",
+     "கடவுளின் மாட்சி பெற்ற அன்னையே ‘அருள் நிறைந்தவள்’ என முதன் முதலில் அதிதூதர் கபிரியேல் சொன்ன போது கொண்டிருந்த பணிவு வணக்கத்துடன் நானும் இவ்வாழ்த்துகளைக் கூறுகிறேன், ஏற்றுகொள்ளும்.",
+     "நீர் அணிந்திருக்கும் முடியில் என் செபங்கள் அத்தனையும் விண்மீன்களெனத் துலங்குமாறு விரும்புகிறேன். வருந்துவோர்க்கு ஆறுதலே, நான் உம்மிடம் இப்போது மன்றாடும் விண்ணப்பங்கள் நிறைவேறுமாறு, உமக்கு வணக்கமாக இதுவரை பரிசுத்தவான்களால் செய்யப்பட்ட எல்லா புனித செயல்களையும் ஒப்புக்கொடுக்கிறேன். உமது திருமகனும், எங்கள் ஆண்டவருமான இயேசுநாதருடைய திரு இருதயத்தில் பொங்கி வழியும் பேரன்பையும், அது போன்ற உமது அன்பையும் பார்த்து, ஏழையான எனது செபத்தை ஏற்று என் மன்றாட்டை அடைந்து தந்தருளும் தாயே! ஆமென்."
+    ]
+   },
+   "source": {
+    "en": "CD — catholicdoors.com",
+    "ta": "HD — holydivine.com (Velankanni Matha)"
+   },
+   "days": 9
+  },
+  {
+   "id": "litany_loreto",
+   "category": "litany",
+   "title": {
+    "en": "Litany of Loreto",
+    "ta": "தேவமாதா பிரார்த்தனை (லொரேட்டோ மன்றாட்டு மாலை)"
+   },
+   "body": {
+    "en": [
+     "Lord, have mercy. — Lord, have mercy.",
+     "Christ, have mercy. — Christ, have mercy.",
+     "Lord, have mercy. — Lord, have mercy.",
+     "Christ, hear us. — Christ, graciously hear us.",
+     "God the Father of heaven, — have mercy on us.",
+     "God the Son, Redeemer of the world, — have mercy on us.",
+     "God the Holy Spirit, — have mercy on us.",
+     "Holy Trinity, one God, — have mercy on us.",
+     "Holy Mary, — pray for us.",
+     "Holy Mother of God, — pray for us.",
+     "Holy Virgin of virgins, — pray for us.",
+     "Mother of Christ, — pray for us.",
+     "Mother of the Church, — pray for us.",
+     "Mother of mercy, — pray for us.",
+     "Mother of divine grace, — pray for us.",
+     "Mother of hope, — pray for us.",
+     "Mother most pure, — pray for us.",
+     "Mother most chaste, — pray for us.",
+     "Mother inviolate, — pray for us.",
+     "Mother undefiled, — pray for us.",
+     "Mother most amiable, — pray for us.",
+     "Mother most admirable, — pray for us.",
+     "Mother of good counsel, — pray for us.",
+     "Mother of our Creator, — pray for us.",
+     "Mother of our Saviour, — pray for us.",
+     "Virgin most prudent, — pray for us.",
+     "Virgin most venerable, — pray for us.",
+     "Virgin most renowned, — pray for us.",
+     "Virgin most powerful, — pray for us.",
+     "Virgin most merciful, — pray for us.",
+     "Virgin most faithful, — pray for us.",
+     "Mirror of justice, — pray for us.",
+     "Seat of wisdom, — pray for us.",
+     "Cause of our joy, — pray for us.",
+     "Spiritual vessel, — pray for us.",
+     "Vessel of honour, — pray for us.",
+     "Singular vessel of devotion, — pray for us.",
+     "Mystical rose, — pray for us.",
+     "Tower of David, — pray for us.",
+     "Tower of ivory, — pray for us.",
+     "House of gold, — pray for us.",
+     "Ark of the covenant, — pray for us.",
+     "Gate of heaven, — pray for us.",
+     "Morning star, — pray for us.",
+     "Health of the sick, — pray for us.",
+     "Refuge of sinners, — pray for us.",
+     "Solace of migrants, — pray for us.",
+     "Comfort of the afflicted, — pray for us.",
+     "Help of Christians, — pray for us.",
+     "Queen of angels, — pray for us.",
+     "Queen of patriarchs, — pray for us.",
+     "Queen of prophets, — pray for us.",
+     "Queen of apostles, — pray for us.",
+     "Queen of martyrs, — pray for us.",
+     "Queen of confessors, — pray for us.",
+     "Queen of virgins, — pray for us.",
+     "Queen of all saints, — pray for us.",
+     "Queen conceived without original sin, — pray for us.",
+     "Queen assumed into heaven, — pray for us.",
+     "Queen of the most holy Rosary, — pray for us.",
+     "Queen of families, — pray for us.",
+     "Queen of peace, — pray for us.",
+     "Lamb of God, who takest away the sins of the world, — spare us, O Lord.",
+     "Lamb of God, who takest away the sins of the world, — graciously hear us, O Lord.",
+     "Lamb of God, who takest away the sins of the world, — have mercy on us.",
+     "Pray for us, O holy Mother of God. — That we may be made worthy of the promises of Christ.",
+     "Let us pray. Grant, we beseech thee, O Lord God, that we thy servants may enjoy perpetual health of mind and body; and by the glorious intercession of the Blessed Mary, ever Virgin, be delivered from present sorrow and enter into the joy of eternal happiness. Through Christ our Lord. Amen."
+    ],
+    "ta": [
+     "சுவாமி கிருபையாயிரும் — சுவாமி கிருபையாயிரும்",
+     "கிறிஸ்துவே கிருபையாயிரும் — கிறிஸ்துவே கிருபையாயிரும்",
+     "சுவாமி கிருபையாயிரும் — சுவாமி கிருபையாயிரும்",
+     "கிறிஸ்துவே எங்கள் பிரார்த்தனையைக் கேட்டருளும் — கிறிஸ்துவே எங்கள் பிரார்த்தனையை நன்றாகக் கேட்டருளும்.",
+     "பரமண்டலங்களிலே இருக்கிற பிதாவாகிய சர்வேசுரா — எங்களை தயை பண்ணி இரட்சியும் சுவாமி",
+     "உலகத்தை மீட்டு இரட்சித்த சுதனாகிய சர்வேசுரா — எங்களை தயை பண்ணி இரட்சியும் சுவாமி",
+     "பரிசுத்த ஆவியாகிய சர்வேசுரா — எங்களை தயை பண்ணி இரட்சியும் சுவாமி",
+     "அர்ச்சிஷ்ட தமத்திருத்துவமாகியிருக்கிற ஏக சர்வேசுரா — எங்களை தயை பண்ணி இரட்சியும் சுவாமி",
+     "அர்ச் மரியாயே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "சர்வேசுரனுடைய அர்ச் மாதாவே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "கன்னியாஸ்திரீகளின் உத்தம கன்னிகையே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "மகா அன்பிற்கு பாத்திரமாயிருக்கிற மாதாவே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "கிறிஸ்துவினுடைய மாதாவே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "தேவ வரப்பிரசாதத்தின் மாதாவே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "மகா பரிசுத்த மாதாவே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "அத்தியந்த விரத்தியாயிருக்கிற மாதாவே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "பழுதற்ற கன்னிகையாயிருக்கிற மாதாவே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "கன்னி சுத்தங்கெடாத மாதாவே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "மகா அன்புக்குப் பாத்திரமாயிருக்கற மாதாவே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "ஆச்சரியத்துக்குரிய மாதாவே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "நல்ல ஆலோசனை மாதாவே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "சிருஷ்டிகருடைய மாதாவே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "இரட்சகருடைய மாதாவே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "மகா புத்தியுடைத்தான கன்னிகையே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "மகா வணக்கத்துக்குரிய கன்னிகையே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "பிரகாசமாய் ஸ்துதிக்கப்பட்ட யோக்கியமாயிருக்கிற கன்னிகையே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "சக்தியுடைத்தவளாயிருக்கிற கன்னிகையே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "தயையுள்ள கன்னிகையே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "விசுவாசியாயிருக்கிற கன்னிகையே — எங்களுக்காக வேண்டிக்கொள்ளும்.",
+     "தருமத்தின் கண்ணாடியே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "ஞானத்துக்கு இருப்பிடமே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "எங்கள் சந்தோஷத்தின் காரணமே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "தேவ இரகசியத்தைக் கொண்டிருக்கிற ரோஜா புஷ்பமே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "ஞான பாத்திரமே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "மகிமைக்குரிய பாத்திரமே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "அத்தியந்த பக்தியுடைத்தான பாத்திரமே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "தாவீது இராஜாவுடைய உப்பரிகையே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "தந்த மயமாயிருக்கிர உப்பரிகையே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "சொர்ண மயமாயிருக்கிற ஆலயமே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "வாக்குத்தத்தத்தின் பெட்டகமே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "பரலோகத்தினுடைய வாசலே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "விடியக்காலத்தின் நட்சத்திரமே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "வியாதிக்காரருக்கு ஆரோக்கியமே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "பாவிகளுக்கு அடைக்கலமே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "கஸ்திப்படுகிறவர்களுக்கு தேற்றரவே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "கிறிஸ்தவர்களுடைய சகாயமே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "சம்மனசுக்களுடைய இராக்கினியே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "பிதா பிதாக்களுடைய இராக்கினியே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "இறைவாக்கினர்களுடைய இராக்கினியே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "அப்போஸ்தலர்களுடைய இராக்கினியே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "மறைசாட்சிகளுடைய இராக்கினியே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "துதியர்களுடைய இராக்கினியே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "கன்னியர்களுடைய இராக்கினியே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "அனைத்துப் புனிதர்களுடைய இராக்கினியே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "ஜென்ம பாவமின்றி உற்பவித்த இராக்கினியே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "பரலேகத்துக்கு ஆரோபணமான இராக்கினியே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "திருச் செபமாலையின் இராக்கினியே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "சமாதானத்தின் இராக்கினியே — எங்களுக்காக வேண்டிக்கொள்ளும்",
+     "உலகத்தின் பாவங்களை போக்குகிற சர்வேசுரனுடைய செம்மறியாகிய சேசுவே — எங்கள் பாவங்களைப் போக்கியருளும் சுவாமி.",
+     "உலகத்தின் பாவங்களை போக்குகிற சர்வேசுரனுடைய செம்மறியாகிய சேசுவே — எங்கள் பிரார்த்தனையைக் கேட்டருளும் சுவாமி.",
+     "உலகத்தின் பாவங்களை போக்குகிற சர்வேசுரனுடைய செம்மறியாகிய சேசுவே — எங்களைத் தயைபண்ணி இரட்சியும் சுவாமி.",
+     "சர்வேசுரனுடைய பரிசுத்த மாதாவே ! இதோ உம்முடைய சரணமாக ஓடிவந்தோம். எங்கள் அவசரங்களிலே நாங்கள் வேண்டிக் கொள்ளுகிறதற்குப் பாராமுகமாய் இராதேயும்.",
+     "ஆசீர்வதிக்கப்பட்டவளுமாய் மோட்சமுடையவளுமாயிருக்கிற நித்திய கன்னிகையே ! சகல ஆபத்துக்களிலேயும் நின்று எங்களைத் தற்காத்துக் கொள்ளும். -ஆமென்.",
+     "இயேசு கிறிஸ்துவின் வாக்குறுதிகளுக்கு நாங்கள் தகுதியுள்ளவர்கள் ஆகும்படி, சர்வேசுரனுடைய பரிசுத்த மாதாவே எங்களுக்காக வேண்டிக்கொள்ளும்.",
+     "ஜெபிப்போமாக :",
+     "இறைவா! முழுமனதோடே தெண்டனாக விழுந்துகிடக்கிற இந்த குடும்பத்தைப் பார்த்து எப்பொழுதும் பரிசுத்த கன்னியான மரியாளுடைய வேண்டுதலினாலே, சகல சத்துருக்களின் சற்பனையிலே நின்று பிரசன்னராய்த் தயை செய்து இரட்சியும். இந்த மன்றாட்டுக்களை எல்லாம் எங்கள் ஆண்டவரான இயேசுநாதருடைய திருமுகத்தைப் பார்த்து எங்களுக்குத் தந்தருளும். -ஆமென்"
+    ]
+   },
+   "source": {
+    "en": "Traditional Catholic text (public domain) (with invocations added by recent Popes)",
+    "ta": "HD — holydivine.com; JS — jebamalaiseivom.blogspot.com (traditional Tamil text)"
+   },
+   "style": "litany"
+  }
+ ],
+ "chaplet": {
+  "id": "divine_mercy",
+  "category": "chaplet",
+  "title": {
+   "en": "Chaplet of Divine Mercy",
+   "ta": "இறை இரக்கத்தின் செபமாலை"
+  },
+  "source": {
+   "en": "Diary of St Faustina Kowalska, 476 & 950 (traditional English)",
+   "ta": "TCP — tamilcatholicprayers.weebly.com/divine_mercy_rosary.html (courtesy shseminary.blogspot.com)"
+  },
+  "opening": {
+   "en": [
+    "You expired, Jesus, but the source of life gushed forth for souls, and the ocean of mercy opened up for the whole world. O Fount of Life, unfathomable Divine Mercy, envelop the whole world and empty yourself out upon us.",
+    "O Blood and Water, which gushed forth from the Heart of Jesus as a fountain of mercy for us, I trust in you! (three times)"
+   ],
+   "ta": [
+    "இயேசுவே! நீர் மரித்தீர். ஆனால் இந்த மரிப்பு ஆன்மாக்களின் வாழ்க்கை ஊற்றாகவும் இரக்கத்தின் கடலுமாகவும் வழிந்தோடியது. ஓ! வாழ்வின் ஊற்றே! கண்டுபிடிக்க முடியாத இறைவனின் இரக்கமே, உலக முழுவதையும் உம்முள் அடக்கி உமது இரக்கம் முழுமையும் எம்மீது பொழிந்தருளும்.",
+    "இயேசுவின் இருதயத்திலிருந்து இரக்கத்தின் ஊற்றாக வழிந்தோடிய இரத்தமே! தண்ணீரே! உம் மீது நம்பிக்கை வைக்கிறேன். (மும்முறை)"
+   ]
+  },
+  "large": {
+   "en": "Eternal Father, I offer you the Body and Blood, Soul and Divinity of your dearly beloved Son, our Lord Jesus Christ, in atonement for our sins and those of the whole world.",
+   "ta": "நித்திய பிதாவே! உமது நேசக்குமாரனாகிய எமது ஆண்டவர் இயேசுக் கிறிஸ்துவின் உடலையும் உதிரத்தையும், ஆன்மாவையும், தெய்வீகத்தையும் எமது பாவங்களுக்காகவும், அகில உலகின் பாவங்களுக்காகவும் பரிகாரமாக உமக்கு ஒப்புக்கொடுக்கிறோம்."
+  },
+  "small": {
+   "en": "For the sake of his sorrowful Passion, have mercy on us and on the whole world.",
+   "ta": "இயேசு கிறிஸ்துவின் வேதனை நிறைந்த பாடுகள் வழியாக எங்கள் மீதும், அகில உலகின் மீதும் இரக்கமாயிரும்."
+  },
+  "concluding": {
+   "en": "Holy God, Holy Mighty One, Holy Immortal One, have mercy on us and on the whole world. (three times)",
+   "ta": "தூய இறைவா, தூய எல்லாம் வல்லவரே, தூய நித்தியரே, எங்கள் மீதும் அகில உலகின் மீதும் இரக்கமாயிரும். (மும்முறை)"
+  },
+  "closing": {
+   "en": "Eternal God, in whom mercy is endless and the treasury of compassion inexhaustible, look kindly upon us and increase your mercy in us, that in difficult moments we might not despair nor become despondent, but with great confidence submit ourselves to your holy will, which is Love and Mercy itself. Amen.",
+   "ta": "இரக்கமுள்ள இயேசுவே, உம்மை நாங்கள் விசுவசிக்கிறோம். உம்மில் எங்கள் நம்பிக்கையை வைக்கிறோம். எங்கள் பலவீனத்திலும், இயலாமையிலும், எங்களுக்கு உதவியாக வாரும். நீர் எல்லோராலும் அறியப்படவும், நேசிக்கப்படவும் செய்ய எங்களுக்கு வரம் தாரும். அணைகடந்த உமது அன்பில் நம்பிக்கை வைக்கவும், உமது மகிமைக்காகவும், எங்கள் மீட்புக்காகவும், உலகிலும் எம்மிலும் உள்ள தீயசக்திகளை முறியடிக்கவும் எமக்கு வரமருளும். ஆமென்."
+  }
+ },
+ "rosary": {
+  "source": {
+   "ta": "BIT — bibleintamil.com (mystery titles & meditations); PCK — Pastoral Center Kumbakonam (scripture references)"
+  },
+  "mysteries": {
+   "joyful": {
+    "title": {
+     "en": "Joyful Mysteries",
+     "ta": "மகிழ்ச்சி மறைபொருள்கள்"
+    },
+    "days": [
+     1,
+     6
+    ],
+    "items": [
+     {
+      "en": "The Annunciation",
+      "ta": "கபிரியேல் தூதர் கன்னி மரியாவுக்குத் தூதுரைத்தது",
+      "ref": "Luke 1:26-38",
+      "meditationTa": "தாழ்ச்சியுடன் வாழ வரம் கேட்போமாக."
+     },
+     {
+      "en": "The Visitation",
+      "ta": "இறையன்னை எலிசபெத்தைச் சந்தித்தது",
+      "ref": "Luke 1:39-56",
+      "meditationTa": "பிறரன்பில் வளர்ச்சிக்காக செபிப்போமாக."
+     },
+     {
+      "en": "The Nativity of our Lord",
+      "ta": "இயேசு பிறந்தது",
+      "ref": "Luke 2:1-20",
+      "meditationTa": "எளிமையை விரும்பி ஏற்று வாழும் வரம் கேட்போமாக."
+     },
+     {
+      "en": "The Presentation in the Temple",
+      "ta": "இயேசுவைக் கோயிலில் காணிக்கையாக ஒப்புக் கொடுத்தது",
+      "ref": "Luke 2:22-38",
+      "meditationTa": "இறைவனின் திருவுளத்துக்குப் பணிந்து நடக்க வரம் கேட்போமாக."
+     },
+     {
+      "en": "The Finding of Jesus in the Temple",
+      "ta": "காணாமற் போன இயேசுவைக் கண்டடைந்தது",
+      "ref": "Luke 2:41-52",
+      "meditationTa": "நாம் அவரை எந்நாளும் தேடி நிற்கச் செபிப்போமாக."
+     }
+    ]
+   },
+   "luminous": {
+    "title": {
+     "en": "Luminous Mysteries",
+     "ta": "ஒளியின் மறைபொருள்கள்"
+    },
+    "days": [
+     4
+    ],
+    "items": [
+     {
+      "en": "The Baptism of Jesus in the Jordan",
+      "ta": "இயேசு யோர்தான் ஆற்றில் திருமுழுக்கு பெற்றது",
+      "ref": "Matthew 3:13-17",
+      "meditationTa": ""
+     },
+     {
+      "en": "The Wedding at Cana",
+      "ta": "கானாவூர் திருமணத்தில் இயேசு தண்ணீரைத் திராட்சை இரசமாக மாற்றியது",
+      "ref": "John 2:1-11",
+      "meditationTa": ""
+     },
+     {
+      "en": "The Proclamation of the Kingdom",
+      "ta": "இயேசு விண்ணரசைப் பறைசாற்றியது",
+      "ref": "Mark 1:14-15",
+      "meditationTa": ""
+     },
+     {
+      "en": "The Transfiguration",
+      "ta": "தாபோர் மலையில் இயேசு உருமாற்றம் பெற்றது",
+      "ref": "Matthew 17:1-8",
+      "meditationTa": ""
+     },
+     {
+      "en": "The Institution of the Eucharist",
+      "ta": "இயேசு கடைசி இரா விருந்துண்டதும் நற்கருணையை ஏற்படுத்தியதும்",
+      "ref": "Luke 22:14-20",
+      "meditationTa": ""
+     }
+    ]
+   },
+   "sorrowful": {
+    "title": {
+     "en": "Sorrowful Mysteries",
+     "ta": "துயர மறைபொருள்கள்"
+    },
+    "days": [
+     2,
+     5
+    ],
+    "items": [
+     {
+      "en": "The Agony in the Garden",
+      "ta": "இயேசு இரத்த வியர்வை சிந்தியது",
+      "ref": "Matthew 26:36-46",
+      "meditationTa": "நம் பாவங்களுக்காக மனத்துயர் அடைய செபிப்போமாக."
+     },
+     {
+      "en": "The Scourging at the Pillar",
+      "ta": "இயேசு கற்றூணில் கட்டுண்டு அடிபட்டது",
+      "ref": "Matthew 27:26",
+      "meditationTa": "புலன்களை அடக்கி வாழும் வரம் கேட்போமாக."
+     },
+     {
+      "en": "The Crowning with Thorns",
+      "ta": "இயேசு முள்முடி தரித்தது",
+      "ref": "Matthew 27:27-31",
+      "meditationTa": "நம்மையே ஒறுக்கவும், நிந்தை தோல்விகளை மகிழ்வுடன் ஏற்கவும் செபிப்போமாக."
+     },
+     {
+      "en": "The Carrying of the Cross",
+      "ta": "இயேசு சிலுவை சுமந்து சென்றது",
+      "ref": "John 19:17",
+      "meditationTa": "வாழ்க்கைச் சுமையைப் பொறுமையோடு ஏற்று வாழச் செபிப்போமாக."
+     },
+     {
+      "en": "The Crucifixion and Death of our Lord",
+      "ta": "இயேசு சிலுவையில் அறையப்பட்டு இறந்தது",
+      "ref": "Luke 23:33-46",
+      "meditationTa": "இயேசுவை அன்பு செய்யவும், பிறரை மன்னிக்கவும் வரம் கேட்போமாக."
+     }
+    ]
+   },
+   "glorious": {
+    "title": {
+     "en": "Glorious Mysteries",
+     "ta": "மகிமை மறைபொருள்கள்"
+    },
+    "days": [
+     3,
+     7
+    ],
+    "items": [
+     {
+      "en": "The Resurrection",
+      "ta": "இயேசு உயிர்த்தெழுந்தது",
+      "ref": "Luke 24:1-12",
+      "meditationTa": "உயிருள்ள விசுவாசத்துடன் வாழ செபிப்போமாக."
+     },
+     {
+      "en": "The Ascension",
+      "ta": "இயேசுவின் விண்ணேற்றம்",
+      "ref": "Luke 24:50-53",
+      "meditationTa": "நம்பிக்கையுடன் விண்ணக வாழ்வைத் தேடும் வரம் கேட்போமாக."
+     },
+     {
+      "en": "The Descent of the Holy Spirit",
+      "ta": "தூய ஆவியாரின் வருகை",
+      "ref": "Acts 2:1-4",
+      "meditationTa": "நாம் அனைவரும் ஆவியாரின் ஒளியையும் அன்பையும் பெற செபிப்போமாக."
+     },
+     {
+      "en": "The Assumption of Mary",
+      "ta": "இறையன்னையின் விண்ணேற்பு",
+      "ref": "Revelation 12:1",
+      "meditationTa": "நாமும் விண்ணக மகிமையில் பங்குபெற செபிப்போமாக."
+     },
+     {
+      "en": "The Coronation of Mary",
+      "ta": "இறையன்னை விண்ணக மண்ணக அரசியாக மணிமுடி சூட்டப் பெற்றது",
+      "ref": "Revelation 12:1-5",
+      "meditationTa": "நம் அன்னையின் மீது ஆழ்ந்த பக்தி கொள்ள செபிப்போமாக."
+     }
+    ]
+   }
+  }
+ },
+ "stations": {
+  "id": "way_of_cross",
+  "title": {
+   "en": "Way of the Cross",
+   "ta": "சிலுவைப் பாதை"
+  },
+  "source": {
+   "en": "Traditional devotion; scripture references only",
+   "ta": "CT — catholictamil.com & nelsonmcbs.com (versicles); TAW — ta.wikipedia.org (stations 9 & 13, CC BY-SA 4.0)"
+  },
+  "versicle": {
+   "en": "We adore you, O Christ, and we praise you. — Because by your holy Cross you have redeemed the world.",
+   "ta": "திவ்விய இயேசுவே! உம்மை ஆராதித்து வணங்கி உமக்கு நன்றியறிந்த தோத்திரம் செய்கிறோம். — அதேனென்றால் உமது பாரமான திருச் சிலுவையாலே உலகை மீட்டீரே!"
+  },
+  "after": {
+   "en": "Our Father · Hail Mary · Glory Be. Have mercy on us, O Lord, have mercy on us. May the souls of the faithful departed, through the mercy of God, rest in peace. Amen.",
+   "ta": "ஒரு பர. அருள். திரி. — எங்கள் பேரில் தயவாயிரும் சுவாமி, எங்கள் பேரில் தயவாயிரும். மரித்த விசுவாசிகளுடைய ஆத்துமாக்கள் சர்வேசுரனுடைய இரக்கத்தினால் நித்திய சமாதானத்தில் இளைப்பாறக்கடவது. ஆமென்."
+  },
+  "stations": [
+   {
+    "n": 1,
+    "title": {
+     "en": "Jesus is condemned to death",
+     "ta": "இயேசு தீர்ப்பிடப்படுகின்றார்"
+    },
+    "ref": "Matthew 27:22-26"
+   },
+   {
+    "n": 2,
+    "title": {
+     "en": "Jesus takes up his Cross",
+     "ta": "இயேசு சிலுவை சுமத்தப்படுகிறார்"
+    },
+    "ref": "John 19:16-17"
+   },
+   {
+    "n": 3,
+    "title": {
+     "en": "Jesus falls the first time",
+     "ta": "இயேசு முதன்முறை தரையில் விழுகின்றார்"
+    },
+    "ref": "Isaiah 53:4-6"
+   },
+   {
+    "n": 4,
+    "title": {
+     "en": "Jesus meets his Mother",
+     "ta": "இயேசு தம் தாயைச் சந்திக்கின்றார்"
+    },
+    "ref": "Luke 2:34-35"
+   },
+   {
+    "n": 5,
+    "title": {
+     "en": "Simon of Cyrene helps Jesus carry the Cross",
+     "ta": "சிலுவையைச் சுமக்க சீமோன் இயேசுவுக்கு உதவுகிறார்"
+    },
+    "ref": "Luke 23:26"
+   },
+   {
+    "n": 6,
+    "title": {
+     "en": "Veronica wipes the face of Jesus",
+     "ta": "வெரோனிக்கா இயேசுவின் முகத்தைத் துடைக்கின்றாள்"
+    },
+    "ref": "Isaiah 53:2-3"
+   },
+   {
+    "n": 7,
+    "title": {
+     "en": "Jesus falls the second time",
+     "ta": "இயேசு இரண்டாம் முறை கீழே விழுகின்றார்"
+    },
+    "ref": "Lamentations 3:1-2, 9"
+   },
+   {
+    "n": 8,
+    "title": {
+     "en": "Jesus meets the women of Jerusalem",
+     "ta": "இயேசு எருசலேம் பெண்களுக்கு ஆறுதல் கூறுகின்றார்"
+    },
+    "ref": "Luke 23:27-31"
+   },
+   {
+    "n": 9,
+    "title": {
+     "en": "Jesus falls the third time",
+     "ta": "இயேசு மூன்றாம் முறை தரையில் விழுகிறார்"
+    },
+    "ref": "Philippians 2:6-8"
+   },
+   {
+    "n": 10,
+    "title": {
+     "en": "Jesus is stripped of his garments",
+     "ta": "இயேசுவின் ஆடைகள் களையப்படுகின்றன"
+    },
+    "ref": "John 19:23-24"
+   },
+   {
+    "n": 11,
+    "title": {
+     "en": "Jesus is nailed to the Cross",
+     "ta": "இயேசுவைச் சிலுவையில் அறைகின்றார்கள்"
+    },
+    "ref": "Luke 23:33-34"
+   },
+   {
+    "n": 12,
+    "title": {
+     "en": "Jesus dies on the Cross",
+     "ta": "இயேசு சிலுவையில் உயிர் விடுகிறார்"
+    },
+    "ref": "John 19:28-30"
+   },
+   {
+    "n": 13,
+    "title": {
+     "en": "Jesus is taken down from the Cross",
+     "ta": "இயேசுவின் உடலைச் சிலுவையிலிருந்து இறக்கி அவர் தாய் மரியாவின் மடியில் கிடத்துகிறார்கள்"
+    },
+    "ref": "John 19:38"
+   },
+   {
+    "n": 14,
+    "title": {
+     "en": "Jesus is laid in the tomb",
+     "ta": "இயேசு கல்லறையில் அடக்கம் செய்யப்படுகிறார்"
+    },
+    "ref": "John 19:40-42"
+   }
+  ]
+ },
+ "mass": [
+  {
+   "section": {
+    "en": "Introductory Rites",
+    "ta": "தொடக்கச் சடங்குகள்"
+   },
+   "parts": [
+    {
+     "title": {
+      "en": "Entrance",
+      "ta": "வருகைப் பாடல்"
+     },
+     "note": {
+      "en": "The priest and ministers process to the altar while the people sing.",
+      "ta": "குருவும் பணியாளர்களும் பீடத்தை நோக்கி வர, மக்கள் பாடுகின்றனர்."
+     },
+     "posture": "stand"
+    },
+    {
+     "title": {
+      "en": "Sign of the Cross & Greeting",
+      "ta": "சிலுவை அடையாளமும் வாழ்த்தும்"
+     },
+     "note": {
+      "en": "We begin in the name of the Trinity; the priest greets the assembly and we reply.",
+      "ta": "மூவொரு இறைவனின் பெயரால் தொடங்குகிறோம்; குருவின் வாழ்த்துக்கு மக்கள் பதிலளிக்கின்றனர்."
+     },
+     "posture": "stand"
+    },
+    {
+     "title": {
+      "en": "Penitential Act",
+      "ta": "மன்னிப்பு வழிபாடு"
+     },
+     "note": {
+      "en": "A moment of silence to recall our sins and ask God's mercy (Confiteor or \"Lord, have mercy\").",
+      "ta": "நம் பாவங்களை நினைவுகூர்ந்து இறை இரக்கத்தை வேண்டும் அமைதி நேரம்."
+     },
+     "posture": "stand"
+    },
+    {
+     "title": {
+      "en": "Kyrie",
+      "ta": "ஆண்டவரே இரக்கமாயிரும்"
+     },
+     "note": {
+      "en": "Kyrie, eleison · Christe, eleison · Kyrie, eleison.",
+      "ta": "ஆண்டவரே இரக்கமாயிரும் · கிறிஸ்துவே இரக்கமாயிரும் · ஆண்டவரே இரக்கமாயிரும்."
+     },
+     "posture": "stand"
+    },
+    {
+     "title": {
+      "en": "Gloria",
+      "ta": "உன்னதங்களிலே"
+     },
+     "note": {
+      "en": "The ancient hymn of praise, sung on Sundays (outside Advent and Lent) and feasts. Follow your parish missalette.",
+      "ta": "ஞாயிறுகளிலும் (திருவருகை, தவக்காலம் தவிர) பெருவிழாக்களிலும் பாடப்படும் புகழ்ப் பாடல். பங்கின் வழிபாட்டு நூலைப் பின்பற்றவும்."
+     },
+     "posture": "stand"
+    },
+    {
+     "title": {
+      "en": "Collect",
+      "ta": "திருக்குழும மன்றாட்டு"
+     },
+     "note": {
+      "en": "The priest gathers the prayers of all into the day's opening prayer. We answer: Amen.",
+      "ta": "அனைவரின் வேண்டுதல்களையும் குரு ஒன்றாகச் சேர்த்து அன்றைய மன்றாட்டைச் சொல்கிறார். மக்கள்: ஆமென்."
+     },
+     "posture": "stand"
+    }
+   ]
+  },
+  {
+   "section": {
+    "en": "Liturgy of the Word",
+    "ta": "இறைவார்த்தை வழிபாடு"
+   },
+   "parts": [
+    {
+     "title": {
+      "en": "First Reading",
+      "ta": "முதல் வாசகம்"
+     },
+     "note": {
+      "en": "Usually from the Old Testament. At the end: \"The word of the Lord.\" — \"Thanks be to God.\"",
+      "ta": "பெரும்பாலும் பழைய ஏற்பாட்டிலிருந்து. வாசக முடிவில் மக்கள் இறைவனுக்கு நன்றி கூறுகின்றனர்."
+     },
+     "posture": "sit"
+    },
+    {
+     "title": {
+      "en": "Responsorial Psalm",
+      "ta": "பதிலுரைப் பாடல்"
+     },
+     "note": {
+      "en": "We repeat the psalm response after each verse.",
+      "ta": "ஒவ்வொரு வசனத்திற்குப் பின்னும் பதிலுரையை மக்கள் திரும்பச் சொல்கின்றனர்."
+     },
+     "posture": "sit"
+    },
+    {
+     "title": {
+      "en": "Second Reading",
+      "ta": "இரண்டாம் வாசகம்"
+     },
+     "note": {
+      "en": "On Sundays and solemnities, from the Apostolic letters.",
+      "ta": "ஞாயிறுகளிலும் பெருவிழாக்களிலும் திருத்தூதர் மடல்களிலிருந்து."
+     },
+     "posture": "sit"
+    },
+    {
+     "title": {
+      "en": "Gospel Acclamation",
+      "ta": "நற்செய்திக்கு முன் வாழ்த்தொலி"
+     },
+     "note": {
+      "en": "Alleluia! (In Lent another acclamation of praise replaces it.)",
+      "ta": "அல்லேலூயா! (தவக்காலத்தில் வேறு புகழ் வாழ்த்தொலி.)"
+     },
+     "posture": "stand"
+    },
+    {
+     "title": {
+      "en": "Gospel",
+      "ta": "நற்செய்தி"
+     },
+     "note": {
+      "en": "We trace small crosses on forehead, lips and heart and listen to Christ who speaks.",
+      "ta": "நெற்றி, உதடு, மார்பில் சிறு சிலுவை வரைந்து பேசும் கிறிஸ்துவுக்குச் செவிமடுக்கிறோம்."
+     },
+     "posture": "stand"
+    },
+    {
+     "title": {
+      "en": "Homily",
+      "ta": "மறையுரை"
+     },
+     "note": {
+      "en": "The priest or deacon breaks open the Word for today.",
+      "ta": "குரு அல்லது திருத்தொண்டர் இன்றைய இறைவார்த்தையை விளக்குகிறார்."
+     },
+     "posture": "sit"
+    },
+    {
+     "title": {
+      "en": "Profession of Faith",
+      "ta": "நம்பிக்கை அறிக்கை"
+     },
+     "note": {
+      "en": "On Sundays and solemnities we profess the Creed (the Apostles' Creed is in the Prayer Treasury).",
+      "ta": "ஞாயிறுகளிலும் பெருவிழாக்களிலும் நம்பிக்கை அறிக்கை (திருத்தூதர் நம்பிக்கை அறிக்கை செபக் களஞ்சியத்தில் உள்ளது)."
+     },
+     "posture": "stand"
+    },
+    {
+     "title": {
+      "en": "Universal Prayer",
+      "ta": "நம்பிக்கையாளர் மன்றாட்டுகள்"
+     },
+     "note": {
+      "en": "Intentions for the Church, the world, those in need and our community. Response: \"Lord, hear our prayer.\"",
+      "ta": "திருஅவை, உலகம், துன்புறுவோர், நம் சமூகத்திற்கான மன்றாட்டுகள். மக்கள்: ஆண்டவரே எங்கள் மன்றாட்டைக் கேட்டருளும்."
+     },
+     "posture": "stand"
+    }
+   ]
+  },
+  {
+   "section": {
+    "en": "Liturgy of the Eucharist",
+    "ta": "நற்கருணை வழிபாடு"
+   },
+   "parts": [
+    {
+     "title": {
+      "en": "Presentation of the Gifts",
+      "ta": "காணிக்கைப் பவனி"
+     },
+     "note": {
+      "en": "Bread and wine are brought to the altar; the collection is taken. Offer your own life with them.",
+      "ta": "அப்பமும் இரசமும் பீடத்திற்குக் கொண்டு வரப்படுகின்றன; உங்கள் வாழ்வையும் அவற்றோடு ஒப்புக்கொடுங்கள்."
+     },
+     "posture": "sit"
+    },
+    {
+     "title": {
+      "en": "Prayer over the Offerings",
+      "ta": "காணிக்கை மன்றாட்டு"
+     },
+     "note": {
+      "en": "We stand and answer: Amen.",
+      "ta": "எழுந்து நின்று: ஆமென்."
+     },
+     "posture": "stand"
+    },
+    {
+     "title": {
+      "en": "Preface & Sanctus",
+      "ta": "தொடக்கவுரையும் தூயவர் பாடலும்"
+     },
+     "note": {
+      "en": "Lift up your hearts! We join the angels singing Holy, Holy, Holy (Isaiah 6:3).",
+      "ta": "இதயங்களை உயர்த்துவோம்! வானதூதர்களோடு இணைந்து \"தூயவர், தூயவர், தூயவர்\" எனப் பாடுகிறோம் (எசாயா 6:3)."
+     },
+     "posture": "stand"
+    },
+    {
+     "title": {
+      "en": "Eucharistic Prayer",
+      "ta": "நற்கருணை மன்றாட்டு"
+     },
+     "note": {
+      "en": "The heart of the Mass: the Holy Spirit is invoked, and at the consecration bread and wine become the Body and Blood of Christ. Kneel in adoration.",
+      "ta": "திருப்பலியின் இதயம்: தூய ஆவியார் இறைஞ்சப்பட, வசீகரத்தில் அப்பமும் இரசமும் கிறிஸ்துவின் உடலும் இரத்தமுமாகின்றன. முழந்தாளிட்டு ஆராதிப்போம்."
+     },
+     "posture": "kneel"
+    },
+    {
+     "title": {
+      "en": "Mystery of Faith",
+      "ta": "விசுவாசத்தின் மறைபொருள்"
+     },
+     "note": {
+      "en": "We proclaim the death and resurrection of the Lord until he comes again.",
+      "ta": "ஆண்டவர் மீண்டும் வரும்வரை அவரது இறப்பையும் உயிர்ப்பையும் அறிக்கையிடுகிறோம்."
+     },
+     "posture": "kneel"
+    },
+    {
+     "title": {
+      "en": "Great Amen",
+      "ta": "பெரிய ஆமென்"
+     },
+     "note": {
+      "en": "Through him, with him and in him… — AMEN!",
+      "ta": "அவர் வழியாக, அவரோடு, அவரில்… — ஆமென்!"
+     },
+     "posture": "kneel"
+    }
+   ]
+  },
+  {
+   "section": {
+    "en": "Communion Rite",
+    "ta": "திருவிருந்துச் சடங்கு"
+   },
+   "parts": [
+    {
+     "title": {
+      "en": "The Lord's Prayer",
+      "ta": "இயேசு கற்பித்த செபம்"
+     },
+     "note": {
+      "en": "Together we pray the Our Father.",
+      "ta": "அனைவரும் இணைந்து இயேசு கற்பித்த செபத்தைச் சொல்கிறோம்."
+     },
+     "posture": "stand"
+    },
+    {
+     "title": {
+      "en": "Sign of Peace",
+      "ta": "சமாதான வாழ்த்து"
+     },
+     "note": {
+      "en": "We offer one another a sign of Christ's peace.",
+      "ta": "கிறிஸ்துவின் அமைதியை ஒருவருக்கொருவர் பகிர்கிறோம்."
+     },
+     "posture": "stand"
+    },
+    {
+     "title": {
+      "en": "Lamb of God",
+      "ta": "இறைவனின் செம்மறி"
+     },
+     "note": {
+      "en": "Agnus Dei — the Host is broken. \"Lamb of God… have mercy on us… grant us peace.\"",
+      "ta": "அப்பம் பிட்கப்படுகிறது. \"உலகின் பாவங்களைப் போக்கும் இறைவனின் செம்மறியே…\""
+     },
+     "posture": "kneel"
+    },
+    {
+     "title": {
+      "en": "Holy Communion",
+      "ta": "திருவிருந்து"
+     },
+     "note": {
+      "en": "Receive reverently. \"The Body of Christ.\" — \"Amen.\" Return to pray in silent thanksgiving.",
+      "ta": "பக்தியுடன் உட்கொள்ளுங்கள். \"கிறிஸ்துவின் திருவுடல்.\" — \"ஆமென்.\" அமைதியாக நன்றி கூறுங்கள்."
+     },
+     "posture": "kneel"
+    },
+    {
+     "title": {
+      "en": "Prayer after Communion",
+      "ta": "திருவிருந்துக்குப் பின் மன்றாட்டு"
+     },
+     "note": {
+      "en": "We stand and answer: Amen.",
+      "ta": "எழுந்து நின்று: ஆமென்."
+     },
+     "posture": "stand"
+    }
+   ]
+  },
+  {
+   "section": {
+    "en": "Concluding Rites",
+    "ta": "நிறைவுச் சடங்குகள்"
+   },
+   "parts": [
+    {
+     "title": {
+      "en": "Blessing",
+      "ta": "ஆசியுரை"
+     },
+     "note": {
+      "en": "The priest blesses us in the name of the Father, Son and Holy Spirit.",
+      "ta": "தந்தை, மகன், தூய ஆவியின் பெயரால் குரு ஆசி வழங்குகிறார்."
+     },
+     "posture": "stand"
+    },
+    {
+     "title": {
+      "en": "Dismissal",
+      "ta": "அனுப்புதல்"
+     },
+     "note": {
+      "en": "Go forth! We answer: \"Thanks be to God\" — and carry the Mass into daily life.",
+      "ta": "செல்லுங்கள்! மக்கள்: \"இறைவனுக்கு நன்றி\" — திருப்பலியை அன்றாட வாழ்வுக்குக் கொண்டு செல்வோம்."
+     },
+     "posture": "stand"
+    }
+   ]
+  }
+ ],
+ "examination": {
+  "source": {
+   "ta": "Commandment titles: TCP — tamilcatholicprayers.weebly.com (பத்துக் கட்டளைகள்); questions written for this app"
+  },
+  "items": [
+   {
+    "n": 1,
+    "title": {
+     "en": "I am the Lord your God; you shall not have strange gods before me.",
+     "ta": "உனக்குக் கர்த்தாவான சர்வேசுரன் நாமே. நம்மைத் தவிர வேறு சர்வேசுரன் உனக்கு இல்லாமல் போவதாக."
+    },
+    "questions": {
+     "en": [
+      "Have I made time for daily prayer?",
+      "Have I trusted in superstition, horoscopes or charms instead of God?",
+      "Have I put money, work or comfort before God?"
+     ],
+     "ta": [
+      "நான் தினமும் செபிக்க நேரம் ஒதுக்கினேனா?",
+      "கடவுளை விட்டு மூடநம்பிக்கை, சோதிடம், தாயத்துகளில் நம்பிக்கை வைத்தேனா?",
+      "பணம், வேலை, சுகத்தைக் கடவுளுக்கு மேலாக வைத்தேனா?"
+     ]
+    }
+   },
+   {
+    "n": 2,
+    "title": {
+     "en": "You shall not take the name of the Lord your God in vain.",
+     "ta": "சர்வேசுரனுடைய திருப்பெயரை வீணாகச் சொல்லாதிருப்பாயாக."
+    },
+    "questions": {
+     "en": [
+      "Have I used God's name carelessly or in anger?",
+      "Have I broken a promise or vow made before God?"
+     ],
+     "ta": [
+      "கடவுளின் பெயரை அலட்சியமாகவோ கோபத்திலோ பயன்படுத்தினேனா?",
+      "கடவுள் முன் செய்த வாக்குறுதியை மீறினேனா?"
+     ]
+    }
+   },
+   {
+    "n": 3,
+    "title": {
+     "en": "Remember to keep holy the Lord's Day.",
+     "ta": "சர்வேசுரனுடைய திருநாட்களைப் பரிசுத்தமாய் அனுசரிக்க மறவாதிருப்பாயாக."
+    },
+    "questions": {
+     "en": [
+      "Have I missed Sunday Mass or a holy day of obligation without serious reason?",
+      "Have I given Sunday to rest, family and God?"
+     ],
+     "ta": [
+      "தகுந்த காரணமின்றி ஞாயிறு அல்லது கடன் திருநாள் திருப்பலியைத் தவறவிட்டேனா?",
+      "ஞாயிறைக் கடவுளுக்கும், குடும்பத்திற்கும், ஓய்வுக்கும் கொடுத்தேனா?"
+     ]
+    }
+   },
+   {
+    "n": 4,
+    "title": {
+     "en": "Honour your father and your mother.",
+     "ta": "பிதாவையும் மாதாவையும் சங்கித்திருப்பாயாக."
+    },
+    "questions": {
+     "en": [
+      "Have I been disrespectful or unkind to my parents or elders?",
+      "Have I neglected those in my care?"
+     ],
+     "ta": [
+      "பெற்றோரையோ பெரியோரையோ மதிக்காமல் நடந்தேனா?",
+      "என் பொறுப்பில் உள்ளவர்களைக் கவனிக்காமல் விட்டேனா?"
+     ]
+    }
+   },
+   {
+    "n": 5,
+    "title": {
+     "en": "You shall not kill.",
+     "ta": "கொலை செய்யாதிருப்பாயாக."
+    },
+    "questions": {
+     "en": [
+      "Have I harboured hatred, anger or a desire for revenge?",
+      "Have I harmed my own health or the life of another?"
+     ],
+     "ta": [
+      "வெறுப்பு, கோபம், பழிவாங்கும் எண்ணம் கொண்டிருந்தேனா?",
+      "என் உடல்நலத்திற்கோ பிறர் உயிருக்கோ தீங்கு செய்தேனா?"
+     ]
+    }
+   },
+   {
+    "n": 6,
+    "title": {
+     "en": "You shall not commit adultery.",
+     "ta": "மோக பாவம் செய்யாதிருப்பாயாக."
+    },
+    "questions": {
+     "en": [
+      "Have I been unfaithful in thought, word or deed?",
+      "Have I respected my body and the dignity of others?"
+     ],
+     "ta": [
+      "எண்ணம், சொல், செயலில் பிரமாணிக்கமின்றி நடந்தேனா?",
+      "என் உடலையும் பிறரின் மாண்பையும் மதித்தேனா?"
+     ]
+    }
+   },
+   {
+    "n": 7,
+    "title": {
+     "en": "You shall not steal.",
+     "ta": "களவு செய்யாதிருப்பாயாக."
+    },
+    "questions": {
+     "en": [
+      "Have I taken or kept what is not mine?",
+      "Have I been honest in my work, wages and business?"
+     ],
+     "ta": [
+      "எனக்குச் சொந்தமில்லாததை எடுத்தேனா அல்லது வைத்துக்கொண்டேனா?",
+      "வேலை, கூலி, வியாபாரத்தில் நேர்மையாக இருந்தேனா?"
+     ]
+    }
+   },
+   {
+    "n": 8,
+    "title": {
+     "en": "You shall not bear false witness against your neighbour.",
+     "ta": "பொய்ச் சாட்சி சொல்லாதிருப்பாயாக."
+    },
+    "questions": {
+     "en": [
+      "Have I lied, gossiped or damaged someone's good name?",
+      "Have I judged others rashly?"
+     ],
+     "ta": [
+      "பொய் சொன்னேனா, புறங்கூறினேனா, பிறர் நற்பெயரைக் கெடுத்தேனா?",
+      "பிறரை அவசரமாகத் தீர்ப்பிட்டேனா?"
+     ]
+    }
+   },
+   {
+    "n": 9,
+    "title": {
+     "en": "You shall not covet your neighbour's wife.",
+     "ta": "பிறர் தாரத்தை விரும்பாதிருப்பாயாக."
+    },
+    "questions": {
+     "en": [
+      "Have I entertained impure desires?",
+      "Have I guarded my eyes and heart, including online?"
+     ],
+     "ta": [
+      "தூய்மையற்ற ஆசைகளுக்கு இடம் கொடுத்தேனா?",
+      "இணையத்திலும் என் கண்களையும் இதயத்தையும் காத்தேனா?"
+     ]
+    }
+   },
+   {
+    "n": 10,
+    "title": {
+     "en": "You shall not covet your neighbour's goods.",
+     "ta": "பிறர் உடைமையை விரும்பாதிருப்பாயாக."
+    },
+    "questions": {
+     "en": [
+      "Have I been envious of what others have?",
+      "Have I been generous to the poor?"
+     ],
+     "ta": [
+      "பிறரிடம் உள்ளதைக் கண்டு பொறாமைப்பட்டேனா?",
+      "ஏழைகளுக்குத் தாராளமாக உதவினேனா?"
+     ]
+    }
+   }
+  ]
+ }
+}

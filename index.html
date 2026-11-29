@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <base href="/">
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Catholic Companion — a bilingual (English · தமிழ்) Catholic app: Vatican News, the liturgical calendar, saint of the day, a private spiritual diary, a haptic Rosary and a treasury of prayers.">
+  <meta name="theme-color" content="#1F4D3A">
+  <meta property="og:title" content="Catholic Companion · கத்தோலிக்க துணை">
+  <meta property="og:description" content="News, the liturgical year, prayer and reflection in English and Tamil.">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Catholic Companion">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <link rel="icon" type="image/png" href="favicon.png"/>
+  <title>Catholic Companion · கத்தோலிக்க துணை</title>
+  <link rel="manifest" href="manifest.json">
+  <style>
+    html, body { margin: 0; height: 100%; background: #FAF6EC; }
+    @media (prefers-color-scheme: dark) { html, body { background: #101512; } }
+    #splash { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+      font-family: Georgia, serif; color: #1F4D3A; letter-spacing: .18em; font-size: 14px; gap: 18px; transition: opacity .4s; }
+    @media (prefers-color-scheme: dark) { #splash { color: #CFE3D6; } }
+    #splash .cross { width: 34px; height: 46px; position: relative; animation: breathe 2.4s ease-in-out infinite; }
+    #splash .cross:before, #splash .cross:after { content: ""; position: absolute; background: #C9A227; border-radius: 2px; }
+    #splash .cross:before { left: 14px; top: 0; width: 6px; height: 46px; }
+    #splash .cross:after { left: 0; top: 12px; width: 34px; height: 6px; }
+    @keyframes breathe { 0%,100% { opacity: .45 } 50% { opacity: 1 } }
+  </style>
+</head>
+<body>
+  <div id="splash"><div class="cross"></div><div>CATHOLIC COMPANION</div></div>
+  <script>
+    window.addEventListener('flutter-first-frame', function () {
+      var s = document.getElementById('splash');
+      if (s) { s.style.opacity = 0; setTimeout(function () { s.remove(); }, 450); }
+    });
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
